@@ -1,0 +1,366 @@
+# Public PR chronology
+
+[Benchmark Lezo](README.md) · [Українською](README.uk.md) · [Direct merges](MERGED.md)
+
+Observed **2026-12-04T00:39:06Z**. **170** public pull requests across **93** external repositories.
+**36 merged**, **106 open**, **28 closed without a direct merge**.
+
+Ordered by submission time in UTC. Each row links to the original GitHub conversation.
+The [original journal](history/2026-11-26/PR_LOG.md#closure-outcomes) preserves source links and outcomes for older closed pull requests.
+
+## Since 26 November 2026
+
+**17** PRs are new to the public inventory, **3** changed state, and **0** are missing from the current search.
+
+- [facebookresearch/nevergrad #1728](https://github.com/facebookresearch/nevergrad/pull/1728) · Open → Merged 2026-11-26T18:12:42Z · [1cf353d6a7e9](https://github.com/facebookresearch/nevergrad/commit/1cf353d6a7e90909e9a326d2e65e0bf7e1ef65ba)
+- [qdrant/qdrant-client #1654](https://github.com/qdrant/qdrant-client/pull/1654) · Open → Closed without direct merge 2026-11-30T10:19:57Z · [maintainer comment](https://github.com/qdrant/qdrant-client/pull/1654#issuecomment-7275445966)
+- [PythonOT/POT #909](https://github.com/PythonOT/POT/pull/909) · Open → Merged 2026-12-02T09:16:01Z · [a3f3736b519c](https://github.com/PythonOT/POT/commit/a3f3736b519c75c58763663b67f37fb457031b58)
+
+## October 2026
+
+- [AndreyBegma/FilesDrop #32](https://github.com/AndreyBegma/FilesDrop/pull/32) · fix(api): retry expired cleanup and enforce URL timeout during DNS
+  - Opened 2026-10-20T13:37:13Z · Merged 2026-10-21T08:49:27Z · [10c96acb9d05](https://github.com/AndreyBegma/FilesDrop/commit/10c96acb9d05abac183a28d0da98ae18c03080fd)
+- [PrimeIntellect-ai/verifiers #2925](https://github.com/PrimeIntellect-ai/verifiers/pull/2925) · fix(agent): isolate sampling for model or client pinned seats
+  - Opened 2026-10-20T14:58:29Z · Closed without direct merge 2026-10-24T14:13:08Z
+- [PrimeIntellect-ai/verifiers #3036](https://github.com/PrimeIntellect-ai/verifiers/pull/3036) · fix: include failure messages in rollout completion logs
+  - Opened 2026-10-31T17:59:54Z · Open
+- [huggingface/datasets #8916](https://github.com/huggingface/datasets/pull/8916) · Fix default configuration selection when updating dataset cards
+  - Opened 2026-10-31T18:41:21Z · Open
+- [qdrant/qdrant-client #1654](https://github.com/qdrant/qdrant-client/pull/1654) · fix(conversions): handle records without payload
+  - Opened 2026-10-31T19:08:25Z · Closed without direct merge 2026-11-30T10:19:57Z
+- [weaviate/weaviate-python-client #2229](https://github.com/weaviate/weaviate-python-client/pull/2229) · fix: preserve single-component vector conversion
+  - Opened 2026-10-31T19:14:35Z · Merged 2026-11-13T08:11:59Z · [2aafa1c49520](https://github.com/weaviate/weaviate-python-client/commit/2aafa1c495209b1515f8199b35f9478afb21761d)
+- [huggingface/accelerate #4484](https://github.com/huggingface/accelerate/pull/4484) · Fix scalar tensor reconstruction in initialize_tensors
+  - Opened 2026-10-31T19:15:39Z · Closed without direct merge 2026-11-13T22:19:36Z
+- [langfuse/langfuse-python #2084](https://github.com/langfuse/langfuse-python/pull/2084) · fix: preserve surrogate-containing metadata in OTLP
+  - Opened 2026-10-31T19:22:24Z · Open
+- [langchain-ai/langsmith-python #88](https://github.com/langchain-ai/langsmith-python/pull/88) · fix(client): normalize optional bulk example arguments
+  - Opened 2026-10-31T19:37:20Z · Open
+- [bentoml/BentoML #5771](https://github.com/bentoml/BentoML/pull/5771) · fix: propagate split-batch recombination errors
+  - Opened 2026-10-31T21:11:59Z · Open
+- [microsoft/semantic-kernel #14701](https://github.com/microsoft/semantic-kernel/pull/14701) · Python: close native generators when stream invocations end
+  - Opened 2026-10-31T21:34:39Z · Merged 2026-11-04T14:46:53Z · [78f612433829](https://github.com/microsoft/semantic-kernel/commit/78f612433829a9bd858e92521c1249d79865bb4f)
+- [chroma-core/chroma #7975](https://github.com/chroma-core/chroma/pull/7975) · &#91;BUG&#93;(python): Isolate persistent settings
+  - Opened 2026-10-31T21:51:26Z · Open
+- [redis/redis-py #4550](https://github.com/redis/redis-py/pull/4550) · Fix connection cleanup when MONITOR context entry fails
+  - Opened 2026-10-31T21:52:45Z · Merged 2026-11-04T15:44:00Z · [d9fede6eb8c3](https://github.com/redis/redis-py/commit/d9fede6eb8c3836a9c632e75303584050f6617de)
+- [onnx/ir-py #521](https://github.com/onnx/ir-py/pull/521) · &#91;passes&#93; Preserve public output aliases during Identity elimination
+  - Opened 2026-10-31T21:54:47Z · Merged 2026-11-03T16:40:54Z · [8dd310a29ebc](https://github.com/onnx/ir-py/commit/8dd310a29ebce88081d2b5e3b90db84720a48d19)
+- [milvus-io/pymilvus #3903](https://github.com/milvus-io/pymilvus/pull/3903) · fix: return no query rows for an empty ID selection
+  - Opened 2026-10-31T21:55:01Z · Open
+- [optuna/optuna #6942](https://github.com/optuna/optuna/pull/6942) · Reject journal trial access after study deletion
+  - Opened 2026-10-31T22:06:54Z · Closed without direct merge 2026-11-02T04:55:34Z
+- [SeldonIO/MLServer #2638](https://github.com/SeldonIO/MLServer/pull/2638) · fix(batching): preserve peers when a batch request is cancelled
+  - Opened 2026-10-31T22:10:12Z · Open
+- [braintrustdata/braintrust-sdk-javascript #2701](https://github.com/braintrustdata/braintrust-sdk-javascript/pull/2701) · fix: preserve UTF-8 in logged ReadableStream byte chunks
+  - Opened 2026-10-31T22:52:22Z · Merged 2026-11-02T11:37:30Z · [27181871510a](https://github.com/braintrustdata/braintrust-sdk-javascript/commit/27181871510a46d294b7fc96d1d76496443a8a20)
+- [docling-project/docling-core #953](https://github.com/docling-project/docling-core/pull/953) · fix: remap copied document comment references
+  - Opened 2026-10-31T23:06:28Z · Open
+- [wandb/weave #8086](https://github.com/wandb/weave/pull/8086) · fix(weave): include cached tokens in Conversation Anthropic usage
+  - Opened 2026-10-31T23:21:24Z · Open
+- [facebookresearch/faiss #5826](https://github.com/facebookresearch/faiss/pull/5826) · fix: respect n0 in Torch reconstruct_n default count
+  - Opened 2026-10-31T23:33:37Z · Open
+- [vibrantlabsai/ragas #3075](https://github.com/vibrantlabsai/ragas/pull/3075) · fix(backends): preserve JSONL artifacts on failed saves
+  - Opened 2026-10-31T23:40:19Z · Open
+- [nmslib/hnswlib #705](https://github.com/nmslib/hnswlib/pull/705) · Restore brute-force label lookup after loading an index
+  - Opened 2026-10-31T23:56:00Z · Open
+
+## November 2026
+
+- [tensorflow/tensorboard #7169](https://github.com/tensorflow/tensorboard/pull/7169) · Fix flush deadlock after writing an empty event
+  - Opened 2026-11-01T00:02:44Z · Open
+- [pytorch/rl #4660](https://github.com/pytorch/rl/pull/4660) · &#91;BugFix&#93; Apply IndependentNormal location scaling during construction
+  - Opened 2026-11-01T00:14:15Z · Open
+- [cornellius-gp/gpytorch #2835](https://github.com/cornellius-gp/gpytorch/pull/2835) · Clear inference caches on module transformations
+  - Opened 2026-11-01T00:17:07Z · Closed without direct merge 2026-11-01T01:27:23Z
+- [pytorch/tensordict #3426](https://github.com/pytorch/tensordict/pull/3426) · &#91;BugFix&#93; Honor partial checkpoint loading for TensorDictParams children
+  - Opened 2026-11-01T00:19:07Z · Closed without direct merge 2026-11-01T20:19:08Z
+- [dask/dask #12694](https://github.com/dask/dask/pull/12694) · &#91;unsupervised AI&#93; Accept false-valued cached dependencies
+  - Opened 2026-11-01T23:49:30Z · Open
+- [dagster-io/dagster #34381](https://github.com/dagster-io/dagster/pull/34381) · fix: avoid busy polling pending pool claims
+  - Opened 2026-11-02T00:02:19Z · Open
+- [dask/distributed #9384](https://github.com/dask/distributed/pull/9384) · &#91;unsupervised AI&#93; Preserve serialized dictionary headers
+  - Opened 2026-11-02T00:02:21Z · Open
+- [onnx/onnx #8734](https://github.com/onnx/onnx/pull/8734) · fix(shape_inference): compute integer range lengths exactly
+  - Opened 2026-11-02T00:14:09Z · Merged 2026-11-04T01:09:20Z · [22ac1f97bb91](https://github.com/onnx/onnx/commit/22ac1f97bb91b8b3933ed2245fe3151a4979f13c)
+- [guidance-ai/llguidance #426](https://github.com/guidance-ai/llguidance/pull/426) · fix: preserve Unicode escapes when converting GBNF to Lark
+  - Opened 2026-11-02T00:17:48Z · Merged 2026-11-11T17:11:19Z · [76a551bb7448](https://github.com/guidance-ai/llguidance/commit/76a551bb74481214244633d0443b0f054a861f10)
+- [pytorch/rl #4662](https://github.com/pytorch/rl/pull/4662) · &#91;BugFix&#93; Jointly broadcast TruncatedNormal parameters and bounds
+  - Opened 2026-11-02T00:26:37Z · Open
+- [567-labs/instructor #2866](https://github.com/567-labs/instructor/pull/2866) · fix: preserve valid Unicode in partial streaming output
+  - Opened 2026-11-02T00:26:40Z · Closed without direct merge 2026-11-05T16:40:27Z
+- [bentoml/BentoML #5772](https://github.com/bentoml/BentoML/pull/5772) · fix: cancel ASGI application when a waiting request is cancelled
+  - Opened 2026-11-02T00:37:41Z · Open
+- [onnx/ir-py #529](https://github.com/onnx/ir-py/pull/529) · &#91;graph&#93; preserve iterator graph input/output slice replacements
+  - Opened 2026-11-02T00:59:00Z · Merged 2026-11-05T21:21:07Z · [045f02a0dad7](https://github.com/onnx/ir-py/commit/045f02a0dad7c8135305e4f5022784d4550d40e7)
+- [deepset-ai/haystack #13520](https://github.com/deepset-ai/haystack/pull/13520) · fix: attempt remaining pipeline cleanup after component errors
+  - Opened 2026-11-02T01:13:48Z · Closed without direct merge 2026-11-11T16:51:09Z
+- [meta-pytorch/botorch #3542](https://github.com/meta-pytorch/botorch/pull/3542) · Preserve scalar precision in make_scipy_bounds
+  - Opened 2026-11-02T01:33:46Z · Closed without direct merge 2026-11-05T23:32:57Z
+- [pyro-ppl/pyro #3510](https://github.com/pyro-ppl/pyro/pull/3510) · Preserve cached parameters when expanding zero-inflated distributions
+  - Opened 2026-11-02T01:47:04Z · Open
+- [cornellius-gp/linear_operator #157](https://github.com/cornellius-gp/linear_operator/pull/157) · Fix rectangular batch-repeat matrix multiplication
+  - Opened 2026-11-02T01:53:26Z · Open
+- [pyro-ppl/numpyro #2401](https://github.com/pyro-ppl/numpyro/pull/2401) · Keep bounded DirichletMultinomial counts in pytree data
+  - Opened 2026-11-02T02:29:52Z · Open
+- [cornellius-gp/gpytorch #2836](https://github.com/cornellius-gp/gpytorch/pull/2836) · Fix multidimensional GibbsKernel normalization
+  - Opened 2026-11-02T02:31:09Z · Open
+- [blackjax-devs/blackjax #1068](https://github.com/blackjax-devs/blackjax/pull/1068) · Avoid exponential overflow in Barker proposal probabilities
+  - Opened 2026-11-02T02:31:51Z · Merged 2026-11-02T14:43:52Z · [211e1e0cf74d](https://github.com/blackjax-devs/blackjax/commit/211e1e0cf74d2f87cb7e290d01617c8b9ded4b34)
+- [tensorly/tensorly #695](https://github.com/tensorly/tensorly/pull/695) · Apply weights and masks to single-factor Khatri-Rao products
+  - Opened 2026-11-02T02:32:44Z · Merged 2026-11-02T23:54:45Z · [cdde62fa67b2](https://github.com/tensorly/tensorly/commit/cdde62fa67b2a7424ed292223de3a049967733fe)
+- [google-deepmind/distrax #393](https://github.com/google-deepmind/distrax/pull/393) · Handle zero-probability bins in CategoricalUniform sampling
+  - Opened 2026-11-02T02:37:09Z · Open
+- [google/flax #5635](https://github.com/google/flax/pull/5635) · Pass a PRNG key to NNX WeightNorm scale initializers
+  - Opened 2026-11-02T02:44:20Z · Open
+- [itsOmidKarami/kraft #1227](https://github.com/itsOmidKarami/kraft/pull/1227) · fix: refresh skills when the MCP server is already registered
+  - Opened 2026-11-02T11:33:42Z · Merged 2026-11-02T12:08:30Z · [ae8813d02015](https://github.com/itsOmidKarami/kraft/commit/ae8813d02015bfeddeea92d26bfc7ca1f85ef53d)
+- [abetlen/llama-cpp-python #2400](https://github.com/abetlen/llama-cpp-python/pull/2400) · fix(cache): evict disk cache states incrementally in LRU order
+  - Opened 2026-11-02T15:17:53Z · Merged 2026-11-23T08:25:31Z · [e9d42342fa95](https://github.com/abetlen/llama-cpp-python/commit/e9d42342fa95151496ec2cd93fbf4ea9066308ee)
+- [google-deepmind/optax #1852](https://github.com/google-deepmind/optax/pull/1852) · Keep zero learning rates from entering MADGRAD dual averages
+  - Opened 2026-11-02T15:17:56Z · Open
+- [pydata/sparse #1021](https://github.com/pydata/sparse/pull/1021) · fix: preserve output buffers in sparse reductions
+  - Opened 2026-11-02T15:27:55Z · Open
+- [jax-ml/ml_dtypes #429](https://github.com/jax-ml/ml_dtypes/pull/429) · Fix complex NaN ordering in sort and searchsorted
+  - Opened 2026-11-02T15:33:35Z · Merged 2026-11-13T15:15:01Z · [70c2b8137c99](https://github.com/jax-ml/ml_dtypes/commit/70c2b8137c99169e8dda2e211f4a01ccd8d61f94)
+- [meta-pytorch/data #1569](https://github.com/meta-pytorch/data/pull/1569) · Propagate shutdown through batch wrappers
+  - Opened 2026-11-02T15:42:22Z · Open
+- [triton-lang/triton #12590](https://github.com/triton-lang/triton/pull/12590) · &#91;RUNTIME&#93; Release autotuner arguments after failed runs
+  - Opened 2026-11-02T15:50:22Z · Closed without direct merge 2026-11-03T18:27:06Z
+- [safetensors/safetensors #900](https://github.com/safetensors/safetensors/pull/900) · Fix CPU allocation of empty PyTorch tensors
+  - Opened 2026-11-02T16:12:11Z · Open
+- [google/grain #1447](https://github.com/google/grain/pull/1447) · Preserve promoted dtype in optimized batching
+  - Opened 2026-11-02T16:15:00Z · Open
+- [google-deepmind/dm-haiku #924](https://github.com/google-deepmind/dm-haiku/pull/924) · Compute LayerNorm statistics in at least float32
+  - Opened 2026-11-02T16:15:03Z · Open
+- [google-deepmind/jmp #57](https://github.com/google-deepmind/jmp/pull/57) · Preserve half loss-scale dtype during adjustment
+  - Opened 2026-11-02T16:22:11Z · Open
+- [sgl-project/sglang #47947](https://github.com/sgl-project/sglang/pull/47947) · &#91;Fix&#93; sampling: Apply additive penalties before repetition scaling
+  - Opened 2026-11-02T16:29:49Z · Open
+- [google-deepmind/chex #484](https://github.com/google-deepmind/chex/pull/484) · Preserve residual keyword arguments in fake_pmap
+  - Opened 2026-11-02T16:54:51Z · Open
+- [google/orbax #3720](https://github.com/google/orbax/pull/3720) · Capture JSON state before asynchronous checkpoint commit
+  - Opened 2026-11-02T16:54:59Z · Open
+- [meta-pytorch/torchsnapshot #186](https://github.com/meta-pytorch/torchsnapshot/pull/186) · Preserve raw tensor bytes with byte-sized storage carriers
+  - Opened 2026-11-02T17:06:19Z · Open
+- [google/flax #5637](https://github.com/google/flax/pull/5637) · Fix negative argnums state filters in NNX graph gradients
+  - Opened 2026-11-02T17:17:55Z · Open
+- [facebookresearch/fairscale #1206](https://github.com/facebookresearch/fairscale/pull/1206) · &#91;fix&#93; Preserve checkpoint owners when deep-copying modules
+  - Opened 2026-11-02T17:28:39Z · Open
+- [google-deepmind/dm_env #25](https://github.com/google-deepmind/dm_env/pull/25) · Reject NaN values in bounded array validation
+  - Opened 2026-11-02T17:38:43Z · Open
+- [apache/tvm-ffi #897](https://github.com/apache/tvm-ffi/pull/897) · &#91;FIX&#93; Keep structural byte hashes independent of storage representation
+  - Opened 2026-11-02T17:58:05Z · Closed without direct merge 2026-11-02T20:58:53Z
+- [dmlc/xgboost #12786](https://github.com/dmlc/xgboost/pull/12786) · Normalize Arrow dictionary category names with PyArrow
+  - Opened 2026-11-02T17:58:16Z · Open
+- [google-deepmind/tree #156](https://github.com/google-deepmind/tree/pull/156) · Keep transparent proxy type checks separate by reported class
+  - Opened 2026-11-02T18:26:07Z · Open
+- [facebookresearch/theseus #683](https://github.com/facebookresearch/theseus/pull/683) · Fix near-pi logarithms with tied largest rotation diagonals
+  - Opened 2026-11-02T18:26:17Z · Open
+- [facebookresearch/optimizers #282](https://github.com/facebookresearch/optimizers/pull/282) · Keep Schedule-Free iterates finite during zero-rate warmup
+  - Opened 2026-11-02T18:26:26Z · Open
+- [PythonOT/POT #909](https://github.com/PythonOT/POT/pull/909) · &#91;MRG&#93; Fix paired Gaussian distances for unequal batch sizes
+  - Opened 2026-11-02T18:41:28Z · Merged 2026-12-02T09:16:01Z · [a3f3736b519c](https://github.com/PythonOT/POT/commit/a3f3736b519c75c58763663b67f37fb457031b58)
+- [meta-pytorch/torchtune #3009](https://github.com/meta-pytorch/torchtune/pull/3009) · Preserve compiled optimizer step arguments when attaching LR schedulers
+  - Opened 2026-11-02T18:59:29Z · Open
+- [meta/Ax #5313](https://github.com/meta/Ax/pull/5313) · Preserve missing metrics when merging repeated measurements
+  - Opened 2026-11-02T19:04:16Z · Open
+- [facebookresearch/nevergrad #1728](https://github.com/facebookresearch/nevergrad/pull/1728) · Fix Pareto dominance in NSGA-II ranking
+  - Opened 2026-11-02T19:24:05Z · Merged 2026-11-26T18:12:42Z · [1cf353d6a7e9](https://github.com/facebookresearch/nevergrad/commit/1cf353d6a7e90909e9a326d2e65e0bf7e1ef65ba)
+- [google-deepmind/optax #1853](https://github.com/google-deepmind/optax/pull/1853) · Avoid gradient-product underflow in Rprop sign comparisons
+  - Opened 2026-11-02T19:30:42Z · Open
+- [NVIDIA/nccl #2551](https://github.com/NVIDIA/nccl/pull/2551) · Propagate ring metadata exchange failures
+  - Opened 2026-11-02T23:14:08Z · Open
+- [triton-lang/triton #12611](https://github.com/triton-lang/triton/pull/12611) · &#91;TritonGPU&#93; Increase the rematerialization cost of full CUDA trig
+  - Opened 2026-11-03T17:11:29Z · Open
+- [patrick-kidger/diffrax #798](https://github.com/patrick-kidger/diffrax/pull/798) · Reset LeapfrogMidpoint history after a vector-field jump
+  - Opened 2026-11-04T07:01:25Z · Open
+- [pydata/sparse #1024](https://github.com/pydata/sparse/pull/1024) · fix: keep Kronecker-product coordinate arithmetic integral
+  - Opened 2026-11-04T07:36:31Z · Open
+- [pymc-devs/pytensor #2602](https://github.com/pymc-devs/pytensor/pull/2602) · Fix default L2 norms for vector axes and empty batches
+  - Opened 2026-11-04T07:49:36Z · Closed without direct merge 2026-11-14T08:53:53Z
+- [data-apis/array-api-extra #1081](https://github.com/data-apis/array-api-extra/pull/1081) · BUG: cov: preserve singleton batch dimensions
+  - Opened 2026-11-04T08:06:41Z · Open
+- [HIPS/autograd #840](https://github.com/HIPS/autograd/pull/840) · Fix normalization in real FFT reverse-mode gradients
+  - Opened 2026-11-04T08:21:59Z · Open
+- [yt-project/unyt #706](https://github.com/yt-project/unyt/pull/706) · BUG: give least-squares residuals squared RHS units
+  - Opened 2026-11-04T08:34:57Z · Open
+- [triton-lang/triton #12619](https://github.com/triton-lang/triton/pull/12619) · &#91;TritonGPU&#93; Preserve mutable loop-bound reads during nested-loop fusion
+  - Opened 2026-11-04T08:38:42Z · Open
+- [pbrod/numdifftools #79](https://github.com/pbrod/numdifftools/pull/79) · fix: correct bicomplex expm1 and mixed Hessians
+  - Opened 2026-11-04T08:40:40Z · Open
+- [dgasmith/opt_einsum #272](https://github.com/dgasmith/opt_einsum/pull/272) · Fix execution options in shared einsum contractions
+  - Opened 2026-11-04T09:10:31Z · Open
+- [tensorly/tensorly #696](https://github.com/tensorly/tensorly/pull/696) · Respect conjugate transpose in complex vector mode products
+  - Opened 2026-11-04T09:27:39Z · Merged 2026-11-23T19:32:10Z · [c1d852b71562](https://github.com/tensorly/tensorly/commit/c1d852b71562922e87bf4be0cf0a4a30d4fb391d)
+- [blackjax-devs/blackjax #1071](https://github.com/blackjax-devs/blackjax/pull/1071) · Fix sample-axis reduction in Schrödinger–Föllmer drift
+  - Opened 2026-11-04T09:54:58Z · Merged 2026-11-11T10:36:19Z · [1d68458a5211](https://github.com/blackjax-devs/blackjax/commit/1d68458a521197fa8117f2bb85bad22e1f2372cd)
+- [geomstats/geomstats #2170](https://github.com/geomstats/geomstats/pull/2170) · Preserve nonzero modes in rank-deficient Siegel exp and log maps
+  - Opened 2026-11-04T09:56:53Z · Merged 2026-11-26T03:13:58Z · [368f60926f4a](https://github.com/geomstats/geomstats/commit/368f60926f4a6a4db4c67b68302ff94673f281b5)
+- [cornellius-gp/gpytorch #2839](https://github.com/cornellius-gp/gpytorch/pull/2839) · Fix rectangular covariance in RBFKernelGradGrad
+  - Opened 2026-11-04T10:29:21Z · Open
+- [pyro-ppl/numpyro #2404](https://github.com/pyro-ppl/numpyro/pull/2404) · fix(distributions): align Cat constraint event masks
+  - Opened 2026-11-04T10:40:09Z · Merged 2026-11-11T12:16:47Z · [c347fbe3bf6f](https://github.com/pyro-ppl/numpyro/commit/c347fbe3bf6f0d45dff337d8c98a0c6fe63a0101)
+- [pyro-ppl/numpyro #2405](https://github.com/pyro-ppl/numpyro/pull/2405) · fix(distributions): preserve GaussianStateSpace variance batch axes
+  - Opened 2026-11-04T10:41:40Z · Merged 2026-11-09T10:13:37Z · [be7c78f25471](https://github.com/pyro-ppl/numpyro/commit/be7c78f254713f6cb7612d064604cd911f1efe80)
+- [PyLops/pylops #837](https://github.com/PyLops/pylops/pull/837) · Fix: dense nonstationary convolution matrix orientation
+  - Opened 2026-11-04T10:56:32Z · Merged 2026-11-04T21:34:47Z · [06dc2761b4ff](https://github.com/PyLops/pylops/commit/06dc2761b4ffc1e6ae899f78a1a950d850a622c4)
+- [google-deepmind/distrax #394](https://github.com/google-deepmind/distrax/pull/394) · Preserve straight-through gradients in combined sampling
+  - Opened 2026-11-04T10:57:46Z · Open
+- [pyro-ppl/pyro #3512](https://github.com/pyro-ppl/pyro/pull/3512) · Fix sample and batch dimensions in diagonal normal mixture sampling
+  - Opened 2026-11-04T11:07:59Z · Open
+- [geoopt/geoopt #282](https://github.com/geoopt/geoopt/pull/282) · Preserve vector batch axes in Sphere subspace projections
+  - Opened 2026-11-04T11:37:35Z · Merged 2026-11-12T08:24:32Z · [b0463ea234e2](https://github.com/geoopt/geoopt/commit/b0463ea234e2f707e77c021d1c6e52f70249bf83)
+- [google-deepmind/distrax #395](https://github.com/google-deepmind/distrax/pull/395) · Compare captured constants before equating transformed KL bijectors
+  - Opened 2026-11-04T11:58:35Z · Open
+- [sgl-project/sglang #48402](https://github.com/sgl-project/sglang/pull/48402) · &#91;Fix&#93; scheduler: Respect earlier EOS in speculative stop handling
+  - Opened 2026-11-04T13:51:14Z · Open
+- [apache/arrow #55395](https://github.com/apache/arrow/pull/55395) · GH-55394: &#91;C++&#93;&#91;Compute&#93; Check overflow when negating duration
+  - Opened 2026-11-04T14:00:12Z · Closed without direct merge 2026-11-04T14:53:38Z
+- [tensorflow/probability #2038](https://github.com/tensorflow/probability/pull/2038) · Fix higher derivatives of Lambert W at zero
+  - Opened 2026-11-04T15:02:50Z · Open
+- [sgl-project/sglang #48419](https://github.com/sgl-project/sglang/pull/48419) · &#91;Fix&#93; scheduler: Keep prefill batches homogeneous by input form
+  - Opened 2026-11-04T16:16:06Z · Open
+- [NVIDIA/warp #2235](https://github.com/NVIDIA/warp/pull/2235) · Fix scaled smoothstep gradients
+  - Opened 2026-11-04T16:19:38Z · Open
+- [apache/tvm-ffi #921](https://github.com/apache/tvm-ffi/pull/921) · &#91;FIX&#93; Keep JSON numbers independent of numeric locale
+  - Opened 2026-11-04T17:25:12Z · Closed without direct merge 2026-11-06T23:02:09Z
+- [cornellius-gp/linear_operator #158](https://github.com/cornellius-gp/linear_operator/pull/158) · Apply left factors once in structured triangular solves
+  - Opened 2026-11-04T17:51:50Z · Open
+- [pyro-ppl/numpyro #2406](https://github.com/pyro-ppl/numpyro/pull/2406) · fix(distributions): preserve ordered logistic tail masses
+  - Opened 2026-11-04T17:59:50Z · Open
+- [patrick-kidger/lineax #268](https://github.com/patrick-kidger/lineax/pull/268) · Preserve reshaping identities during materialisation
+  - Opened 2026-11-04T18:00:35Z · Merged 2026-11-09T21:40:44Z · [316b6913025f](https://github.com/patrick-kidger/lineax/commit/316b6913025f451e5d5518d4ff09d156d99a5634)
+- [ott-jax/ott #716](https://github.com/ott-jax/ott/pull/716) · Fix custom implicit differentiation solver dispatch
+  - Opened 2026-11-04T18:37:34Z · Merged 2026-11-05T21:21:59Z · [8683e37d162d](https://github.com/ott-jax/ott/commit/8683e37d162db8b1fbb746afc28825c938f6e833)
+- [cornellius-gp/gpytorch #2840](https://github.com/cornellius-gp/gpytorch/pull/2840) · Fix parameter batch axes in Hamming IMQ covariances
+  - Opened 2026-11-04T18:50:40Z · Open
+- [patrick-kidger/diffrax #799](https://github.com/patrick-kidger/diffrax/pull/799) · Preserve PyTrees in interpolation increments
+  - Opened 2026-11-04T18:54:35Z · Open
+- [blackjax-devs/blackjax #1072](https://github.com/blackjax-devs/blackjax/pull/1072) · Preserve the previous target during partial-posterior mutation
+  - Opened 2026-11-04T19:41:02Z · Merged 2026-11-11T10:37:23Z · [e8db80fa586a](https://github.com/blackjax-devs/blackjax/commit/e8db80fa586a12fdca044fbdfd3f364fdeb58619)
+- [meta-pytorch/botorch #3545](https://github.com/meta-pytorch/botorch/pull/3545) · Refresh IndexSampler when ensemble probabilities change
+  - Opened 2026-11-04T19:59:48Z · Open
+- [google-deepmind/optax #1854](https://github.com/google-deepmind/optax/pull/1854) · Reset Lookahead at synchronized fast parameters
+  - Opened 2026-11-04T21:38:40Z · Open
+- [patrick-kidger/optimistix #248](https://github.com/patrick-kidger/optimistix/pull/248) · Use a descent fallback when the indirect damping root fails
+  - Opened 2026-11-04T21:46:39Z · Open
+- [patrick-kidger/equinox #1282](https://github.com/patrick-kidger/equinox/pull/1282) · Recognize NumPy bfloat16 and float8 leaves in filtered gradients
+  - Opened 2026-11-04T22:48:54Z · Open
+- [cornellius-gp/gpytorch #2841](https://github.com/cornellius-gp/gpytorch/pull/2841) · Normalize negative tensor event indices in multitask covariance
+  - Opened 2026-11-04T23:08:02Z · Open
+- [cornellius-gp/linear_operator #161](https://github.com/cornellius-gp/linear_operator/pull/161) · Preserve diagonal batch axes in block-diagonal products
+  - Opened 2026-11-04T23:42:46Z · Open
+- [tensorflow/probability #2039](https://github.com/tensorflow/probability/pull/2039) · Restore atan_difference gradients at negative-one products
+  - Opened 2026-11-05T00:27:38Z · Open
+- [google-deepmind/optax #1855](https://github.com/google-deepmind/optax/pull/1855) · Return scalar arrays from skip_not_finite for inactive optimizer groups
+  - Opened 2026-11-05T00:51:31Z · Open
+- [onnx/ir-py #531](https://github.com/onnx/ir-py/pull/531) · &#91;passes&#93; Preserve signed zero in floating CSE attribute keys
+  - Opened 2026-11-05T01:01:04Z · Merged 2026-11-24T01:56:16Z · [588ee507f3e4](https://github.com/onnx/ir-py/commit/588ee507f3e4eb5d186d2fd657886084996b7c57)
+- [martenlienen/torchode #56](https://github.com/martenlienen/torchode/pull/56) · Backpropagate from the first evaluation to the initial time
+  - Opened 2026-11-05T01:21:43Z · Merged 2026-11-06T10:56:19Z · [40894a21a9f7](https://github.com/martenlienen/torchode/commit/40894a21a9f7a51133f79ea2bbdb4bccd5a29162)
+- [onnx/ir-py #533](https://github.com/onnx/ir-py/pull/533) · &#91;passes&#93; Preserve independent Dropout evaluations during CSE
+  - Opened 2026-11-05T01:58:41Z · Merged 2026-11-05T21:15:56Z · [4b0302491a60](https://github.com/onnx/ir-py/commit/4b0302491a601f445e9035097d0b9f6f0f7f90fe)
+- [GPflow/GPflow #2178](https://github.com/GPflow/GPflow/pull/2178) · Fix multidimensional periodic Matern covariances
+  - Opened 2026-11-05T03:01:56Z · Open
+- [pyro-ppl/pyro #3513](https://github.com/pyro-ppl/pyro/pull/3513) · Preserve Delta density terms in KL-based ELBOs
+  - Opened 2026-11-05T03:23:11Z · Open
+- [cornellius-gp/linear_operator #162](https://github.com/cornellius-gp/linear_operator/pull/162) · Fix log determinants with constant Kronecker diagonal noise
+  - Opened 2026-11-05T03:40:13Z · Open
+- [tensorly/tensorly #701](https://github.com/tensorly/tensorly/pull/701) · Prevent cancelling updates from stopping FISTA early
+  - Opened 2026-11-05T03:50:53Z · Merged 2026-11-16T14:34:19Z · [b418996c8c4e](https://github.com/tensorly/tensorly/commit/b418996c8c4e4760f9268c3f6d634987fb64ea3b)
+- [NVIDIA/warp #2245](https://github.com/NVIDIA/warp/pull/2245) · Widen float16 atan2 gradient intermediates
+  - Opened 2026-11-05T03:56:50Z · Merged 2026-11-14T18:16:10Z · [f9fb080f3948](https://github.com/NVIDIA/warp/commit/f9fb080f39486f317ad44900d899f43d7233e2dc)
+- [google-deepmind/distrax #396](https://github.com/google-deepmind/distrax/pull/396) · Broadcast SplitCoupling halves over batch axes
+  - Opened 2026-11-05T04:17:28Z · Open
+- [google-deepmind/dm-haiku #925](https://github.com/google-deepmind/dm-haiku/pull/925) · Use carried Haiku state in while-loop conditions
+  - Opened 2026-11-05T06:09:06Z · Open
+- [meta-pytorch/botorch #3546](https://github.com/meta-pytorch/botorch/pull/3546) · Compute Gaussian mixture variance from centered means
+  - Opened 2026-11-05T07:18:33Z · Open
+- [pyro-ppl/numpyro #2410](https://github.com/pyro-ppl/numpyro/pull/2410) · fix(distributions): infer RecursiveLinearTransform parameter batches
+  - Opened 2026-11-05T07:28:24Z · Open
+- [cornellius-gp/gpytorch #2842](https://github.com/cornellius-gp/gpytorch/pull/2842) · Fix multitask covariance ordering during arithmetic
+  - Opened 2026-11-05T07:34:03Z · Open
+- [apache/tvm #20986](https://github.com/apache/tvm/pull/20986) · &#91;Fix&#93;&#91;Relax&#93; Preserve PyTorch grid_sample grid layout
+  - Opened 2026-11-15T19:15:18Z · Open
+- [apache/tvm #20987](https://github.com/apache/tvm/pull/20987) · &#91;Fix&#93;&#91;Relax&#93; Preserve 16-bit quantization saturation
+  - Opened 2026-11-15T19:22:09Z · Open
+- [apache/tvm #20988](https://github.com/apache/tvm/pull/20988) · &#91;Fix&#93;&#91;Relax&#93;&#91;ONNX&#93; Keep anonymous dimensions independent
+  - Opened 2026-11-15T19:27:50Z · Open
+- [apache/tvm #20989](https://github.com/apache/tvm/pull/20989) · &#91;Fix&#93;&#91;Relax&#93; Preserve stack axes in ConvertLayout
+  - Opened 2026-11-15T19:38:09Z · Open
+- [NVIDIA/warp #2341](https://github.com/NVIDIA/warp/pull/2341) · Avoid reciprocal overflow in log adjoint
+  - Opened 2026-11-15T19:42:39Z · Open
+- [apache/tvm #20990](https://github.com/apache/tvm/pull/20990) · &#91;Fix&#93;&#91;TOPI&#93; Allow empty GatherElements indices
+  - Opened 2026-11-15T19:50:40Z · Open
+- [apache/tvm #20991](https://github.com/apache/tvm/pull/20991) · &#91;Fix&#93;&#91;Relax&#93; Drop integer-indexed axes in the Torch FX importer
+  - Opened 2026-11-15T20:03:28Z · Open
+- [apache/tvm #20992](https://github.com/apache/tvm/pull/20992) · &#91;Fix&#93;&#91;TOPI&#93; Handle singleton align-corners resize axes
+  - Opened 2026-11-15T20:09:16Z · Open
+- [apache/tvm #20993](https://github.com/apache/tvm/pull/20993) · &#91;Fix&#93;&#91;Relax&#93; Lower single boolean masks in Torch tensor indexing
+  - Opened 2026-11-15T20:24:12Z · Open
+- [apache/tvm-tirx #247](https://github.com/apache/tvm-tirx/pull/247) · &#91;FIX&#93;&#91;LLVM&#93; Emit Float6 literals as integer payloads
+  - Opened 2026-11-15T20:36:58Z · Closed without direct merge 2026-11-20T20:18:12Z
+- [llvm/llvm-project #242876](https://github.com/llvm/llvm-project/pull/242876) · &#91;LLVM&#93;&#91;InstSimplify&#93; Preserve negative zero in constrained fsub
+  - Opened 2026-11-15T21:54:09Z · Closed without direct merge 2026-11-16T16:44:25Z
+- [llvm/llvm-project #242877](https://github.com/llvm/llvm-project/pull/242877) · &#91;LLVM&#93;&#91;AggressiveInstCombine&#93; Preserve the FP environment of strict sqrt calls
+  - Opened 2026-11-15T21:54:21Z · Closed without direct merge 2026-11-16T16:44:27Z
+- [llvm/llvm-project #242878](https://github.com/llvm/llvm-project/pull/242878) · &#91;LLVM&#93;&#91;InstCombine&#93; Avoid overflow while computing fptrunc midpoints
+  - Opened 2026-11-15T21:54:28Z · Closed without direct merge 2026-11-16T16:44:28Z
+- [llvm/llvm-project #242881](https://github.com/llvm/llvm-project/pull/242881) · &#91;MLIR&#93;&#91;IntegerRange&#93; Honor unsigned bounds in SCF loops
+  - Opened 2026-11-15T22:05:44Z · Closed without direct merge 2026-11-16T16:44:30Z
+- [llvm/llvm-project #242882](https://github.com/llvm/llvm-project/pull/242882) · &#91;MLIR&#93;&#91;Linalg&#93; Preserve whole-tensor selects with dynamic shapes
+  - Opened 2026-11-15T22:05:51Z · Closed without direct merge 2026-11-16T16:44:32Z
+- [llvm/llvm-project #242883](https://github.com/llvm/llvm-project/pull/242883) · &#91;MLIR&#93;&#91;Linalg&#93; Preserve dominance when expanding tensor.pad
+  - Opened 2026-11-15T22:05:58Z · Closed without direct merge 2026-11-16T16:44:34Z
+- [llvm/llvm-project #242884](https://github.com/llvm/llvm-project/pull/242884) · &#91;MLIR&#93;&#91;TOSA&#93; Lower tile with multiple dynamic dimensions
+  - Opened 2026-11-15T22:06:05Z · Closed without direct merge 2026-11-16T16:44:36Z
+- [llvm/llvm-project #242885](https://github.com/llvm/llvm-project/pull/242885) · &#91;MLIR&#93;&#91;ValueBounds&#93; Reject unrepresentable wide SSA constants
+  - Opened 2026-11-15T22:06:13Z · Closed without direct merge 2026-11-16T16:44:37Z
+- [llvm/llvm-project #242886](https://github.com/llvm/llvm-project/pull/242886) · &#91;MLIR&#93;&#91;VectorToLLVM&#93; Preserve fused rounding when lowering vector.fma
+  - Opened 2026-11-15T22:06:20Z · Closed without direct merge 2026-11-16T16:44:39Z
+- [llvm/llvm-project #242889](https://github.com/llvm/llvm-project/pull/242889) · &#91;AArch64&#93; Preserve all 16 lanes when packing SVE comparison bits
+  - Opened 2026-11-15T22:08:54Z · Closed without direct merge 2026-11-16T16:44:41Z
+- [llvm/llvm-project #242901](https://github.com/llvm/llvm-project/pull/242901) · &#91;RISCV&#93; Avoid double rounding in scalar f16 FMA on Zfhmin without D
+  - Opened 2026-11-15T22:59:09Z · Closed without direct merge 2026-11-16T16:44:42Z
+- [seL4/seL4 #1855](https://github.com/seL4/seL4/pull/1855) · aarch64,hyp: decode 4 KiB stage-2 granule support
+  - Opened 2026-11-15T23:31:31Z · Closed without direct merge 2026-11-16T11:00:34Z
+- [seL4/seL4 #1856](https://github.com/seL4/seL4/pull/1856) · riscv,plic: omit ineffective boot-time claim and completion
+  - Opened 2026-11-15T23:31:35Z · Closed without direct merge 2026-11-16T15:35:24Z
+- [s0fractal/warrant #609](https://github.com/s0fractal/warrant/pull/609) · board: resume a projection when a draft-create reply is lost
+  - Opened 2026-11-26T10:45:26Z · Merged 2026-11-27T02:54:47Z · [81268a03798a](https://github.com/s0fractal/warrant/commit/81268a03798a3aa3a8723fcfed751cef9fe709bd)
+- [s0fractal/warrant #610](https://github.com/s0fractal/warrant/pull/610) · serve: keep both reader marks when /seen requests overlap
+  - Opened 2026-11-26T10:45:28Z · Merged 2026-11-26T15:53:48Z · [cd95eb35fc7d](https://github.com/s0fractal/warrant/commit/cd95eb35fc7dbc718ba17385d2a745e3800a6f29)
+- [s0fractal/warrant #611](https://github.com/s0fractal/warrant/pull/611) · graph: enforce the walk limit at each discovery
+  - Opened 2026-11-26T10:45:31Z · Merged 2026-11-27T02:52:31Z · [20b2602a45ce](https://github.com/s0fractal/warrant/commit/20b2602a45ce93f740cb9650978190c6094e5670)
+- [s0fractal/warrant #612](https://github.com/s0fractal/warrant/pull/612) · graph: find grounded cycles in one closure traversal
+  - Opened 2026-11-26T10:45:34Z · Merged 2026-11-27T03:07:11Z · [1acd188539e1](https://github.com/s0fractal/warrant/commit/1acd188539e1901ea216c17d19e16af3a6f8827b)
+- [s0fractal/warrant #613](https://github.com/s0fractal/warrant/pull/613) · agent find: respect JSON types in exact filters
+  - Opened 2026-11-26T10:45:37Z · Merged 2026-11-27T02:55:46Z · [ca4bfaa7a7fa](https://github.com/s0fractal/warrant/commit/ca4bfaa7a7fa6593e87a5ff436784e674b32b578)
+
+## December 2026
+
+- [NVIDIA/warp #2486](https://github.com/NVIDIA/warp/pull/2486) · Test float16 atan2 jet derivatives after scaling
+  - Opened 2026-12-01T20:59:16Z · Open
+- [antomys/CuriousBenchmarks #217](https://github.com/antomys/CuriousBenchmarks/pull/217) · Enumerate deferred LINQ sorts in SortArrayByArray benchmarks
+  - Opened 2026-12-03T21:56:09Z · Open
+- [antomys/CuriousBenchmarks #218](https://github.com/antomys/CuriousBenchmarks/pull/218) · Require matching commit and job for runtime deltas
+  - Opened 2026-12-03T21:56:22Z · Open
+- [antomys/CuriousBenchmarks #219](https://github.com/antomys/CuriousBenchmarks/pull/219) · Require complete ratios for the machine ranking
+  - Opened 2026-12-03T21:56:24Z · Open
+- [antomys/CuriousBenchmarks #220](https://github.com/antomys/CuriousBenchmarks/pull/220) · Handle root-relative paths in URI benchmark helpers
+  - Opened 2026-12-03T21:56:26Z · Open
+- [antomys/CuriousBenchmarks #221](https://github.com/antomys/CuriousBenchmarks/pull/221) · Document the fixed-key GroupBy workload and input size
+  - Opened 2026-12-03T21:56:28Z · Open
+- [antomys/CuriousBenchmarks #222](https://github.com/antomys/CuriousBenchmarks/pull/222) · Describe deferred field reads in the binary serializer results
+  - Opened 2026-12-03T21:56:30Z · Open
+- [antomys/CuriousBenchmarks #223](https://github.com/antomys/CuriousBenchmarks/pull/223) · Build pooled slugs from the written prefix
+  - Opened 2026-12-03T21:56:32Z · Open
+- [antomys/CuriousBenchmarks #224](https://github.com/antomys/CuriousBenchmarks/pull/224) · Use reference equality for QueryValueStringBuilder
+  - Opened 2026-12-03T21:56:34Z · Open
+- [antomys/CuriousBenchmarks #225](https://github.com/antomys/CuriousBenchmarks/pull/225) · Isolate cached query builders and clear them on failure
+  - Opened 2026-12-03T21:56:36Z · Open
+- [antomys/CuriousBenchmarks #226](https://github.com/antomys/CuriousBenchmarks/pull/226) · Initialize every returned slot in the pooled iterator
+  - Opened 2026-12-03T21:56:38Z · Open
+- [antomys/CuriousBenchmarks #227](https://github.com/antomys/CuriousBenchmarks/pull/227) · Use one JsonSrcGen converter per thread
+  - Opened 2026-12-03T21:56:40Z · Open

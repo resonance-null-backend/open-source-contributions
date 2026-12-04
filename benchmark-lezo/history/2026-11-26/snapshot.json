@@ -1,0 +1,1851 @@
+{
+  "observed_at_utc": "2026-11-26T05:52:34Z",
+  "author": "resonance-null",
+  "scope": "Public GitHub pull requests authored by the account now named resonance-null in repositories owned by other accounts.",
+  "source": {
+    "query": "GitHub public PR search, by author at observation time, sorted by creation date descending.",
+    "graphql_public_external_counts": [
+      50,
+      50,
+      50,
+      3
+    ],
+    "rest_search_identities_matched": true,
+    "previous_snapshot_utc": "2026-11-16T07:59:13.000542+00:00",
+    "previous_visible": 157,
+    "new_submissions_since_previous": 0,
+    "missing_from_both_listings_and_rest_404": 4
+  },
+  "cohorts": {
+    "first_pass": {
+      "historical_size": 20,
+      "historical_repositories": 18,
+      "first_submission_utc": "2026-11-04T07:01:25Z",
+      "last_submission_utc": "2026-11-04T11:58:35Z",
+      "visible_prs": [
+        "https://github.com/HIPS/autograd/pull/840",
+        "https://github.com/PyLops/pylops/pull/837",
+        "https://github.com/blackjax-devs/blackjax/pull/1071",
+        "https://github.com/cornellius-gp/gpytorch/pull/2839",
+        "https://github.com/data-apis/array-api-extra/pull/1081",
+        "https://github.com/dgasmith/opt_einsum/pull/272",
+        "https://github.com/geomstats/geomstats/pull/2170",
+        "https://github.com/geoopt/geoopt/pull/282",
+        "https://github.com/google-deepmind/distrax/pull/394",
+        "https://github.com/google-deepmind/distrax/pull/395",
+        "https://github.com/patrick-kidger/diffrax/pull/798",
+        "https://github.com/pbrod/numdifftools/pull/79",
+        "https://github.com/pydata/sparse/pull/1024",
+        "https://github.com/pymc-devs/pytensor/pull/2602",
+        "https://github.com/pyro-ppl/numpyro/pull/2404",
+        "https://github.com/pyro-ppl/numpyro/pull/2405",
+        "https://github.com/pyro-ppl/pyro/pull/3512",
+        "https://github.com/tensorly/tensorly/pull/696",
+        "https://github.com/triton-lang/triton/pull/12619",
+        "https://github.com/yt-project/unyt/pull/706"
+      ],
+      "unavailable_count": 0
+    },
+    "second_pass": {
+      "historical_size": 35,
+      "historical_repositories": 24,
+      "first_submission_utc": "2026-11-04T13:51:14Z",
+      "last_submission_utc": "2026-11-05T07:34:03Z",
+      "visible_prs": [
+        "https://github.com/GPflow/GPflow/pull/2178",
+        "https://github.com/NVIDIA/warp/pull/2235",
+        "https://github.com/NVIDIA/warp/pull/2245",
+        "https://github.com/apache/arrow/pull/55395",
+        "https://github.com/apache/tvm-ffi/pull/921",
+        "https://github.com/blackjax-devs/blackjax/pull/1072",
+        "https://github.com/cornellius-gp/gpytorch/pull/2840",
+        "https://github.com/cornellius-gp/gpytorch/pull/2841",
+        "https://github.com/cornellius-gp/gpytorch/pull/2842",
+        "https://github.com/cornellius-gp/linear_operator/pull/158",
+        "https://github.com/cornellius-gp/linear_operator/pull/161",
+        "https://github.com/cornellius-gp/linear_operator/pull/162",
+        "https://github.com/google-deepmind/distrax/pull/396",
+        "https://github.com/google-deepmind/dm-haiku/pull/925",
+        "https://github.com/google-deepmind/optax/pull/1854",
+        "https://github.com/google-deepmind/optax/pull/1855",
+        "https://github.com/martenlienen/torchode/pull/56",
+        "https://github.com/meta-pytorch/botorch/pull/3545",
+        "https://github.com/meta-pytorch/botorch/pull/3546",
+        "https://github.com/onnx/ir-py/pull/531",
+        "https://github.com/onnx/ir-py/pull/533",
+        "https://github.com/ott-jax/ott/pull/716",
+        "https://github.com/patrick-kidger/diffrax/pull/799",
+        "https://github.com/patrick-kidger/equinox/pull/1282",
+        "https://github.com/patrick-kidger/lineax/pull/268",
+        "https://github.com/patrick-kidger/optimistix/pull/248",
+        "https://github.com/pyro-ppl/numpyro/pull/2406",
+        "https://github.com/pyro-ppl/numpyro/pull/2410",
+        "https://github.com/pyro-ppl/pyro/pull/3513",
+        "https://github.com/sgl-project/sglang/pull/48402",
+        "https://github.com/sgl-project/sglang/pull/48419",
+        "https://github.com/tensorflow/probability/pull/2038",
+        "https://github.com/tensorflow/probability/pull/2039",
+        "https://github.com/tensorly/tensorly/pull/701"
+      ],
+      "unavailable_count": 1
+    }
+  },
+  "pull_requests": [
+    {
+      "url": "https://github.com/seL4/seL4/pull/1856",
+      "repository": "seL4/seL4",
+      "title": "riscv,plic: omit ineffective boot-time claim and completion",
+      "state": "CLOSED",
+      "created_at": "2026-11-15T23:31:35Z",
+      "closed_at": "2026-11-16T15:35:24Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "priority_tradeoff",
+        "uk": "Мейнтейнер зазначив, що зміна відома, а відкритим лишається рішення, чи потрібна вона проєкту.",
+        "en": "The maintainer said the change was already known and the open issue was whether the project should make it.",
+        "sources": [
+          "https://github.com/seL4/seL4/pull/1856#issuecomment-6920963786"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/seL4/seL4/pull/1855",
+      "repository": "seL4/seL4",
+      "title": "aarch64,hyp: decode 4 KiB stage-2 granule support",
+      "state": "CLOSED",
+      "created_at": "2026-11-15T23:31:31Z",
+      "closed_at": "2026-11-16T11:00:34Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "technical_objection",
+        "uk": "Мейнтейнер вказав, що підтримки FEAT_LPA2 немає, та попросив окреме подання для неї.",
+        "en": "The maintainer pointed out that FEAT_LPA2 is unsupported and asked for a separate proposal for that support.",
+        "sources": [
+          "https://github.com/seL4/seL4/pull/1855#issuecomment-6914556281"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/llvm/llvm-project/pull/242901",
+      "repository": "llvm/llvm-project",
+      "title": "[RISCV] Avoid double rounding in scalar f16 FMA on Zfhmin without D",
+      "state": "CLOSED",
+      "created_at": "2026-11-15T22:59:09Z",
+      "closed_at": "2026-11-16T16:44:42Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "author_closed",
+        "uk": "PR закрив автор. Окремого пояснення причини в переглянутій хронології цього PR немає.",
+        "en": "The author closed the PR. The reviewed timeline contains no specific explanation for its closure.",
+        "sources": [
+          "https://github.com/llvm/llvm-project/pull/242901"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/llvm/llvm-project/pull/242889",
+      "repository": "llvm/llvm-project",
+      "title": "[AArch64] Preserve all 16 lanes when packing SVE comparison bits",
+      "state": "CLOSED",
+      "created_at": "2026-11-15T22:08:54Z",
+      "closed_at": "2026-11-16T16:44:41Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "author_closed",
+        "uk": "PR закрив автор. Окремого пояснення причини в переглянутій хронології цього PR немає.",
+        "en": "The author closed the PR. The reviewed timeline contains no specific explanation for its closure.",
+        "sources": [
+          "https://github.com/llvm/llvm-project/pull/242889"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/llvm/llvm-project/pull/242886",
+      "repository": "llvm/llvm-project",
+      "title": "[MLIR][VectorToLLVM] Preserve fused rounding when lowering vector.fma",
+      "state": "CLOSED",
+      "created_at": "2026-11-15T22:06:20Z",
+      "closed_at": "2026-11-16T16:44:39Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "author_closed",
+        "uk": "PR закрив автор. Окремого пояснення причини в переглянутій хронології цього PR немає.",
+        "en": "The author closed the PR. The reviewed timeline contains no specific explanation for its closure.",
+        "sources": [
+          "https://github.com/llvm/llvm-project/pull/242886"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/llvm/llvm-project/pull/242885",
+      "repository": "llvm/llvm-project",
+      "title": "[MLIR][ValueBounds] Reject unrepresentable wide SSA constants",
+      "state": "CLOSED",
+      "created_at": "2026-11-15T22:06:13Z",
+      "closed_at": "2026-11-16T16:44:37Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "author_closed",
+        "uk": "PR закрив автор. Окремого пояснення причини в переглянутій хронології цього PR немає.",
+        "en": "The author closed the PR. The reviewed timeline contains no specific explanation for its closure.",
+        "sources": [
+          "https://github.com/llvm/llvm-project/pull/242885"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/llvm/llvm-project/pull/242884",
+      "repository": "llvm/llvm-project",
+      "title": "[MLIR][TOSA] Lower tile with multiple dynamic dimensions",
+      "state": "CLOSED",
+      "created_at": "2026-11-15T22:06:05Z",
+      "closed_at": "2026-11-16T16:44:36Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "author_closed",
+        "uk": "PR закрив автор. Окремого пояснення причини в переглянутій хронології цього PR немає.",
+        "en": "The author closed the PR. The reviewed timeline contains no specific explanation for its closure.",
+        "sources": [
+          "https://github.com/llvm/llvm-project/pull/242884"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/llvm/llvm-project/pull/242883",
+      "repository": "llvm/llvm-project",
+      "title": "[MLIR][Linalg] Preserve dominance when expanding tensor.pad",
+      "state": "CLOSED",
+      "created_at": "2026-11-15T22:05:58Z",
+      "closed_at": "2026-11-16T16:44:34Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "author_closed",
+        "uk": "PR закрив автор. Окремого пояснення причини в переглянутій хронології цього PR немає.",
+        "en": "The author closed the PR. The reviewed timeline contains no specific explanation for its closure.",
+        "sources": [
+          "https://github.com/llvm/llvm-project/pull/242883"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/llvm/llvm-project/pull/242882",
+      "repository": "llvm/llvm-project",
+      "title": "[MLIR][Linalg] Preserve whole-tensor selects with dynamic shapes",
+      "state": "CLOSED",
+      "created_at": "2026-11-15T22:05:51Z",
+      "closed_at": "2026-11-16T16:44:32Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "author_closed",
+        "uk": "PR закрив автор. Окремого пояснення причини в переглянутій хронології цього PR немає.",
+        "en": "The author closed the PR. The reviewed timeline contains no specific explanation for its closure.",
+        "sources": [
+          "https://github.com/llvm/llvm-project/pull/242882"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/llvm/llvm-project/pull/242881",
+      "repository": "llvm/llvm-project",
+      "title": "[MLIR][IntegerRange] Honor unsigned bounds in SCF loops",
+      "state": "CLOSED",
+      "created_at": "2026-11-15T22:05:44Z",
+      "closed_at": "2026-11-16T16:44:30Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "author_closed",
+        "uk": "PR закрив автор. Окремого пояснення причини в переглянутій хронології цього PR немає.",
+        "en": "The author closed the PR. The reviewed timeline contains no specific explanation for its closure.",
+        "sources": [
+          "https://github.com/llvm/llvm-project/pull/242881"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/llvm/llvm-project/pull/242878",
+      "repository": "llvm/llvm-project",
+      "title": "[LLVM][InstCombine] Avoid overflow while computing fptrunc midpoints",
+      "state": "CLOSED",
+      "created_at": "2026-11-15T21:54:28Z",
+      "closed_at": "2026-11-16T16:44:28Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "author_closed",
+        "uk": "PR закрив автор. Окремого пояснення причини в переглянутій хронології цього PR немає.",
+        "en": "The author closed the PR. The reviewed timeline contains no specific explanation for its closure.",
+        "sources": [
+          "https://github.com/llvm/llvm-project/pull/242878"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/llvm/llvm-project/pull/242877",
+      "repository": "llvm/llvm-project",
+      "title": "[LLVM][AggressiveInstCombine] Preserve the FP environment of strict sqrt calls",
+      "state": "CLOSED",
+      "created_at": "2026-11-15T21:54:21Z",
+      "closed_at": "2026-11-16T16:44:27Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "author_closed",
+        "uk": "PR закрив автор. Окремого пояснення причини в переглянутій хронології цього PR немає.",
+        "en": "The author closed the PR. The reviewed timeline contains no specific explanation for its closure.",
+        "sources": [
+          "https://github.com/llvm/llvm-project/pull/242877"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/llvm/llvm-project/pull/242876",
+      "repository": "llvm/llvm-project",
+      "title": "[LLVM][InstSimplify] Preserve negative zero in constrained fsub",
+      "state": "CLOSED",
+      "created_at": "2026-11-15T21:54:09Z",
+      "closed_at": "2026-11-16T16:44:25Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "author_closed",
+        "uk": "PR закрив автор. Окремого пояснення причини в переглянутій хронології цього PR немає.",
+        "en": "The author closed the PR. The reviewed timeline contains no specific explanation for its closure.",
+        "sources": [
+          "https://github.com/llvm/llvm-project/pull/242876"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/apache/tvm-tirx/pull/247",
+      "repository": "apache/tvm-tirx",
+      "title": "[FIX][LLVM] Emit Float6 literals as integer payloads",
+      "state": "CLOSED",
+      "created_at": "2026-11-15T20:36:58Z",
+      "closed_at": "2026-11-20T20:18:12Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "priority_tradeoff",
+        "uk": "Мейнтейнер закрив зі статусом «not planned». Детальнішої причини не наведено.",
+        "en": "The maintainer closed this as not planned and gave no further detail.",
+        "sources": [
+          "https://github.com/apache/tvm-tirx/pull/247#issuecomment-7049668970"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/apache/tvm/pull/20993",
+      "repository": "apache/tvm",
+      "title": "[Fix][Relax] Lower single boolean masks in Torch tensor indexing",
+      "state": "OPEN",
+      "created_at": "2026-11-15T20:24:12Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/apache/tvm/pull/20992",
+      "repository": "apache/tvm",
+      "title": "[Fix][TOPI] Handle singleton align-corners resize axes",
+      "state": "OPEN",
+      "created_at": "2026-11-15T20:09:16Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/apache/tvm/pull/20991",
+      "repository": "apache/tvm",
+      "title": "[Fix][Relax] Drop integer-indexed axes in the Torch FX importer",
+      "state": "OPEN",
+      "created_at": "2026-11-15T20:03:28Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/apache/tvm/pull/20990",
+      "repository": "apache/tvm",
+      "title": "[Fix][TOPI] Allow empty GatherElements indices",
+      "state": "OPEN",
+      "created_at": "2026-11-15T19:50:40Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/NVIDIA/warp/pull/2341",
+      "repository": "NVIDIA/warp",
+      "title": "Avoid reciprocal overflow in log adjoint",
+      "state": "OPEN",
+      "created_at": "2026-11-15T19:42:39Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/apache/tvm/pull/20989",
+      "repository": "apache/tvm",
+      "title": "[Fix][Relax] Preserve stack axes in ConvertLayout",
+      "state": "OPEN",
+      "created_at": "2026-11-15T19:38:09Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/apache/tvm/pull/20988",
+      "repository": "apache/tvm",
+      "title": "[Fix][Relax][ONNX] Keep anonymous dimensions independent",
+      "state": "OPEN",
+      "created_at": "2026-11-15T19:27:50Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/apache/tvm/pull/20987",
+      "repository": "apache/tvm",
+      "title": "[Fix][Relax] Preserve 16-bit quantization saturation",
+      "state": "OPEN",
+      "created_at": "2026-11-15T19:22:09Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/apache/tvm/pull/20986",
+      "repository": "apache/tvm",
+      "title": "[Fix][Relax] Preserve PyTorch grid_sample grid layout",
+      "state": "OPEN",
+      "created_at": "2026-11-15T19:15:18Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/cornellius-gp/gpytorch/pull/2842",
+      "repository": "cornellius-gp/gpytorch",
+      "title": "Fix multitask covariance ordering during arithmetic",
+      "state": "OPEN",
+      "created_at": "2026-11-05T07:34:03Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/pyro-ppl/numpyro/pull/2410",
+      "repository": "pyro-ppl/numpyro",
+      "title": "fix(distributions): infer RecursiveLinearTransform parameter batches",
+      "state": "OPEN",
+      "created_at": "2026-11-05T07:28:24Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/meta-pytorch/botorch/pull/3546",
+      "repository": "meta-pytorch/botorch",
+      "title": "Compute Gaussian mixture variance from centered means",
+      "state": "OPEN",
+      "created_at": "2026-11-05T07:18:33Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/google-deepmind/dm-haiku/pull/925",
+      "repository": "google-deepmind/dm-haiku",
+      "title": "Use carried Haiku state in while-loop conditions",
+      "state": "OPEN",
+      "created_at": "2026-11-05T06:09:06Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/google-deepmind/distrax/pull/396",
+      "repository": "google-deepmind/distrax",
+      "title": "Broadcast SplitCoupling halves over batch axes",
+      "state": "OPEN",
+      "created_at": "2026-11-05T04:17:28Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/NVIDIA/warp/pull/2245",
+      "repository": "NVIDIA/warp",
+      "title": "Widen float16 atan2 gradient intermediates",
+      "state": "MERGED",
+      "created_at": "2026-11-05T03:56:50Z",
+      "closed_at": "2026-11-14T18:16:10Z",
+      "merged_at": "2026-11-14T18:16:10Z",
+      "merge_commit": "f9fb080f39486f317ad44900d899f43d7233e2dc"
+    },
+    {
+      "url": "https://github.com/tensorly/tensorly/pull/701",
+      "repository": "tensorly/tensorly",
+      "title": "Prevent cancelling updates from stopping FISTA early",
+      "state": "MERGED",
+      "created_at": "2026-11-05T03:50:53Z",
+      "closed_at": "2026-11-16T14:34:19Z",
+      "merged_at": "2026-11-16T14:34:19Z",
+      "merge_commit": "b418996c8c4e4760f9268c3f6d634987fb64ea3b"
+    },
+    {
+      "url": "https://github.com/cornellius-gp/linear_operator/pull/162",
+      "repository": "cornellius-gp/linear_operator",
+      "title": "Fix log determinants with constant Kronecker diagonal noise",
+      "state": "OPEN",
+      "created_at": "2026-11-05T03:40:13Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/pyro-ppl/pyro/pull/3513",
+      "repository": "pyro-ppl/pyro",
+      "title": "Preserve Delta density terms in KL-based ELBOs",
+      "state": "OPEN",
+      "created_at": "2026-11-05T03:23:11Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/GPflow/GPflow/pull/2178",
+      "repository": "GPflow/GPflow",
+      "title": "Fix multidimensional periodic Matern covariances",
+      "state": "OPEN",
+      "created_at": "2026-11-05T03:01:56Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/onnx/ir-py/pull/533",
+      "repository": "onnx/ir-py",
+      "title": "[passes] Preserve independent Dropout evaluations during CSE",
+      "state": "MERGED",
+      "created_at": "2026-11-05T01:58:41Z",
+      "closed_at": "2026-11-05T21:15:56Z",
+      "merged_at": "2026-11-05T21:15:56Z",
+      "merge_commit": "4b0302491a601f445e9035097d0b9f6f0f7f90fe"
+    },
+    {
+      "url": "https://github.com/martenlienen/torchode/pull/56",
+      "repository": "martenlienen/torchode",
+      "title": "Backpropagate from the first evaluation to the initial time",
+      "state": "MERGED",
+      "created_at": "2026-11-05T01:21:43Z",
+      "closed_at": "2026-11-06T10:56:19Z",
+      "merged_at": "2026-11-06T10:56:19Z",
+      "merge_commit": "40894a21a9f7a51133f79ea2bbdb4bccd5a29162"
+    },
+    {
+      "url": "https://github.com/onnx/ir-py/pull/531",
+      "repository": "onnx/ir-py",
+      "title": "[passes] Preserve signed zero in floating CSE attribute keys",
+      "state": "MERGED",
+      "created_at": "2026-11-05T01:01:04Z",
+      "closed_at": "2026-11-24T01:56:16Z",
+      "merged_at": "2026-11-24T01:56:16Z",
+      "merge_commit": "588ee507f3e4eb5d186d2fd657886084996b7c57"
+    },
+    {
+      "url": "https://github.com/google-deepmind/optax/pull/1855",
+      "repository": "google-deepmind/optax",
+      "title": "Return scalar arrays from skip_not_finite for inactive optimizer groups",
+      "state": "OPEN",
+      "created_at": "2026-11-05T00:51:31Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/tensorflow/probability/pull/2039",
+      "repository": "tensorflow/probability",
+      "title": "Restore atan_difference gradients at negative-one products",
+      "state": "OPEN",
+      "created_at": "2026-11-05T00:27:38Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/cornellius-gp/linear_operator/pull/161",
+      "repository": "cornellius-gp/linear_operator",
+      "title": "Preserve diagonal batch axes in block-diagonal products",
+      "state": "OPEN",
+      "created_at": "2026-11-04T23:42:46Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/cornellius-gp/gpytorch/pull/2841",
+      "repository": "cornellius-gp/gpytorch",
+      "title": "Normalize negative tensor event indices in multitask covariance",
+      "state": "OPEN",
+      "created_at": "2026-11-04T23:08:02Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/patrick-kidger/equinox/pull/1282",
+      "repository": "patrick-kidger/equinox",
+      "title": "Recognize NumPy bfloat16 and float8 leaves in filtered gradients",
+      "state": "OPEN",
+      "created_at": "2026-11-04T22:48:54Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/patrick-kidger/optimistix/pull/248",
+      "repository": "patrick-kidger/optimistix",
+      "title": "Use a descent fallback when the indirect damping root fails",
+      "state": "OPEN",
+      "created_at": "2026-11-04T21:46:39Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/google-deepmind/optax/pull/1854",
+      "repository": "google-deepmind/optax",
+      "title": "Reset Lookahead at synchronized fast parameters",
+      "state": "OPEN",
+      "created_at": "2026-11-04T21:38:40Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/meta-pytorch/botorch/pull/3545",
+      "repository": "meta-pytorch/botorch",
+      "title": "Refresh IndexSampler when ensemble probabilities change",
+      "state": "OPEN",
+      "created_at": "2026-11-04T19:59:48Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/blackjax-devs/blackjax/pull/1072",
+      "repository": "blackjax-devs/blackjax",
+      "title": "Preserve the previous target during partial-posterior mutation",
+      "state": "MERGED",
+      "created_at": "2026-11-04T19:41:02Z",
+      "closed_at": "2026-11-11T10:37:23Z",
+      "merged_at": "2026-11-11T10:37:23Z",
+      "merge_commit": "e8db80fa586a12fdca044fbdfd3f364fdeb58619"
+    },
+    {
+      "url": "https://github.com/patrick-kidger/diffrax/pull/799",
+      "repository": "patrick-kidger/diffrax",
+      "title": "Preserve PyTrees in interpolation increments",
+      "state": "OPEN",
+      "created_at": "2026-11-04T18:54:35Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/cornellius-gp/gpytorch/pull/2840",
+      "repository": "cornellius-gp/gpytorch",
+      "title": "Fix parameter batch axes in Hamming IMQ covariances",
+      "state": "OPEN",
+      "created_at": "2026-11-04T18:50:40Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/ott-jax/ott/pull/716",
+      "repository": "ott-jax/ott",
+      "title": "Fix custom implicit differentiation solver dispatch",
+      "state": "MERGED",
+      "created_at": "2026-11-04T18:37:34Z",
+      "closed_at": "2026-11-05T21:21:59Z",
+      "merged_at": "2026-11-05T21:21:59Z",
+      "merge_commit": "8683e37d162db8b1fbb746afc28825c938f6e833"
+    },
+    {
+      "url": "https://github.com/patrick-kidger/lineax/pull/268",
+      "repository": "patrick-kidger/lineax",
+      "title": "Preserve reshaping identities during materialisation",
+      "state": "MERGED",
+      "created_at": "2026-11-04T18:00:35Z",
+      "closed_at": "2026-11-09T21:40:44Z",
+      "merged_at": "2026-11-09T21:40:44Z",
+      "merge_commit": "316b6913025f451e5d5518d4ff09d156d99a5634"
+    },
+    {
+      "url": "https://github.com/pyro-ppl/numpyro/pull/2406",
+      "repository": "pyro-ppl/numpyro",
+      "title": "fix(distributions): preserve ordered logistic tail masses",
+      "state": "OPEN",
+      "created_at": "2026-11-04T17:59:50Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/cornellius-gp/linear_operator/pull/158",
+      "repository": "cornellius-gp/linear_operator",
+      "title": "Apply left factors once in structured triangular solves",
+      "state": "OPEN",
+      "created_at": "2026-11-04T17:51:50Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/apache/tvm-ffi/pull/921",
+      "repository": "apache/tvm-ffi",
+      "title": "[FIX] Keep JSON numbers independent of numeric locale",
+      "state": "CLOSED",
+      "created_at": "2026-11-04T17:25:12Z",
+      "closed_at": "2026-11-06T23:02:09Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "merged_replacement",
+        "uk": "Мейнтейнер позначив подання як superseded. Злитий #948 вирішує ту саму проблему локалі. Публічний зв’язок щодо використання наших тестів лишається непідтвердженим.",
+        "en": "The maintainer marked the PR as superseded. Merged #948 addresses the same locale issue. Public acknowledgement of test reuse remains unconfirmed.",
+        "sources": [
+          "https://github.com/apache/tvm-ffi/pull/921#issuecomment-6697946402",
+          "https://github.com/apache/tvm-ffi/pull/921#issuecomment-6698539346",
+          "https://github.com/apache/tvm-ffi/pull/948"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/NVIDIA/warp/pull/2235",
+      "repository": "NVIDIA/warp",
+      "title": "Fix scaled smoothstep gradients",
+      "state": "OPEN",
+      "created_at": "2026-11-04T16:19:38Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/sgl-project/sglang/pull/48419",
+      "repository": "sgl-project/sglang",
+      "title": "[Fix] scheduler: Keep prefill batches homogeneous by input form",
+      "state": "OPEN",
+      "created_at": "2026-11-04T16:16:06Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/tensorflow/probability/pull/2038",
+      "repository": "tensorflow/probability",
+      "title": "Fix higher derivatives of Lambert W at zero",
+      "state": "OPEN",
+      "created_at": "2026-11-04T15:02:50Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/apache/arrow/pull/55395",
+      "repository": "apache/arrow",
+      "title": "GH-55394: [C++][Compute] Check overflow when negating duration",
+      "state": "CLOSED",
+      "created_at": "2026-11-04T14:00:12Z",
+      "closed_at": "2026-11-04T14:53:38Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "contribution_process",
+        "uk": "У коментарі при закритті колаборатор послався на своє сприйняття формату AI-внеску. Технічної причини в цьому поясненні немає.",
+        "en": "The closing collaborator cited their assessment of the AI contribution format. The explanation did not give a technical reason.",
+        "sources": [
+          "https://github.com/apache/arrow/pull/55395#issuecomment-6633821546"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/sgl-project/sglang/pull/48402",
+      "repository": "sgl-project/sglang",
+      "title": "[Fix] scheduler: Respect earlier EOS in speculative stop handling",
+      "state": "OPEN",
+      "created_at": "2026-11-04T13:51:14Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/google-deepmind/distrax/pull/395",
+      "repository": "google-deepmind/distrax",
+      "title": "Compare captured constants before equating transformed KL bijectors",
+      "state": "OPEN",
+      "created_at": "2026-11-04T11:58:35Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/geoopt/geoopt/pull/282",
+      "repository": "geoopt/geoopt",
+      "title": "Preserve vector batch axes in Sphere subspace projections",
+      "state": "MERGED",
+      "created_at": "2026-11-04T11:37:35Z",
+      "closed_at": "2026-11-12T08:24:32Z",
+      "merged_at": "2026-11-12T08:24:32Z",
+      "merge_commit": "b0463ea234e2f707e77c021d1c6e52f70249bf83"
+    },
+    {
+      "url": "https://github.com/pyro-ppl/pyro/pull/3512",
+      "repository": "pyro-ppl/pyro",
+      "title": "Fix sample and batch dimensions in diagonal normal mixture sampling",
+      "state": "OPEN",
+      "created_at": "2026-11-04T11:07:59Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/google-deepmind/distrax/pull/394",
+      "repository": "google-deepmind/distrax",
+      "title": "Preserve straight-through gradients in combined sampling",
+      "state": "OPEN",
+      "created_at": "2026-11-04T10:57:46Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/PyLops/pylops/pull/837",
+      "repository": "PyLops/pylops",
+      "title": "Fix: dense nonstationary convolution matrix orientation",
+      "state": "MERGED",
+      "created_at": "2026-11-04T10:56:32Z",
+      "closed_at": "2026-11-04T21:34:47Z",
+      "merged_at": "2026-11-04T21:34:47Z",
+      "merge_commit": "06dc2761b4ffc1e6ae899f78a1a950d850a622c4"
+    },
+    {
+      "url": "https://github.com/pyro-ppl/numpyro/pull/2405",
+      "repository": "pyro-ppl/numpyro",
+      "title": "fix(distributions): preserve GaussianStateSpace variance batch axes",
+      "state": "MERGED",
+      "created_at": "2026-11-04T10:41:40Z",
+      "closed_at": "2026-11-09T10:13:37Z",
+      "merged_at": "2026-11-09T10:13:37Z",
+      "merge_commit": "be7c78f254713f6cb7612d064604cd911f1efe80"
+    },
+    {
+      "url": "https://github.com/pyro-ppl/numpyro/pull/2404",
+      "repository": "pyro-ppl/numpyro",
+      "title": "fix(distributions): align Cat constraint event masks",
+      "state": "MERGED",
+      "created_at": "2026-11-04T10:40:09Z",
+      "closed_at": "2026-11-11T12:16:47Z",
+      "merged_at": "2026-11-11T12:16:47Z",
+      "merge_commit": "c347fbe3bf6f0d45dff337d8c98a0c6fe63a0101"
+    },
+    {
+      "url": "https://github.com/cornellius-gp/gpytorch/pull/2839",
+      "repository": "cornellius-gp/gpytorch",
+      "title": "Fix rectangular covariance in RBFKernelGradGrad",
+      "state": "OPEN",
+      "created_at": "2026-11-04T10:29:21Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/geomstats/geomstats/pull/2170",
+      "repository": "geomstats/geomstats",
+      "title": "Preserve nonzero modes in rank-deficient Siegel exp and log maps",
+      "state": "MERGED",
+      "created_at": "2026-11-04T09:56:53Z",
+      "closed_at": "2026-11-26T03:13:58Z",
+      "merged_at": "2026-11-26T03:13:58Z",
+      "merge_commit": "368f60926f4a6a4db4c67b68302ff94673f281b5"
+    },
+    {
+      "url": "https://github.com/blackjax-devs/blackjax/pull/1071",
+      "repository": "blackjax-devs/blackjax",
+      "title": "Fix sample-axis reduction in Schrödinger–Föllmer drift",
+      "state": "MERGED",
+      "created_at": "2026-11-04T09:54:58Z",
+      "closed_at": "2026-11-11T10:36:19Z",
+      "merged_at": "2026-11-11T10:36:19Z",
+      "merge_commit": "1d68458a521197fa8117f2bb85bad22e1f2372cd"
+    },
+    {
+      "url": "https://github.com/tensorly/tensorly/pull/696",
+      "repository": "tensorly/tensorly",
+      "title": "Respect conjugate transpose in complex vector mode products",
+      "state": "MERGED",
+      "created_at": "2026-11-04T09:27:39Z",
+      "closed_at": "2026-11-23T19:32:10Z",
+      "merged_at": "2026-11-23T19:32:10Z",
+      "merge_commit": "c1d852b71562922e87bf4be0cf0a4a30d4fb391d"
+    },
+    {
+      "url": "https://github.com/dgasmith/opt_einsum/pull/272",
+      "repository": "dgasmith/opt_einsum",
+      "title": "Fix execution options in shared einsum contractions",
+      "state": "OPEN",
+      "created_at": "2026-11-04T09:10:31Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/pbrod/numdifftools/pull/79",
+      "repository": "pbrod/numdifftools",
+      "title": "fix: correct bicomplex expm1 and mixed Hessians",
+      "state": "OPEN",
+      "created_at": "2026-11-04T08:40:40Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/triton-lang/triton/pull/12619",
+      "repository": "triton-lang/triton",
+      "title": "[TritonGPU] Preserve mutable loop-bound reads during nested-loop fusion",
+      "state": "OPEN",
+      "created_at": "2026-11-04T08:38:42Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/yt-project/unyt/pull/706",
+      "repository": "yt-project/unyt",
+      "title": "BUG: give least-squares residuals squared RHS units",
+      "state": "OPEN",
+      "created_at": "2026-11-04T08:34:57Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/HIPS/autograd/pull/840",
+      "repository": "HIPS/autograd",
+      "title": "Fix normalization in real FFT reverse-mode gradients",
+      "state": "OPEN",
+      "created_at": "2026-11-04T08:21:59Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/data-apis/array-api-extra/pull/1081",
+      "repository": "data-apis/array-api-extra",
+      "title": "BUG: cov: preserve singleton batch dimensions",
+      "state": "OPEN",
+      "created_at": "2026-11-04T08:06:41Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/pymc-devs/pytensor/pull/2602",
+      "repository": "pymc-devs/pytensor",
+      "title": "Fix default L2 norms for vector axes and empty batches",
+      "state": "CLOSED",
+      "created_at": "2026-11-04T07:49:36Z",
+      "closed_at": "2026-11-14T08:53:53Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "merged_replacement",
+        "uk": "Злитий #2666 охоплює той самий дефект norm та прямо вказує, що замінює і закриває #2602.",
+        "en": "Merged #2666 covers the same norm defect and explicitly says it supersedes and closes #2602.",
+        "sources": [
+          "https://github.com/pymc-devs/pytensor/pull/2666"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/pydata/sparse/pull/1024",
+      "repository": "pydata/sparse",
+      "title": "fix: keep Kronecker-product coordinate arithmetic integral",
+      "state": "OPEN",
+      "created_at": "2026-11-04T07:36:31Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/patrick-kidger/diffrax/pull/798",
+      "repository": "patrick-kidger/diffrax",
+      "title": "Reset LeapfrogMidpoint history after a vector-field jump",
+      "state": "OPEN",
+      "created_at": "2026-11-04T07:01:25Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/triton-lang/triton/pull/12611",
+      "repository": "triton-lang/triton",
+      "title": "[TritonGPU] Increase the rematerialization cost of full CUDA trig",
+      "state": "OPEN",
+      "created_at": "2026-11-03T17:11:29Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/NVIDIA/nccl/pull/2551",
+      "repository": "NVIDIA/nccl",
+      "title": "Propagate ring metadata exchange failures",
+      "state": "OPEN",
+      "created_at": "2026-11-02T23:14:08Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/google-deepmind/optax/pull/1853",
+      "repository": "google-deepmind/optax",
+      "title": "Avoid gradient-product underflow in Rprop sign comparisons",
+      "state": "OPEN",
+      "created_at": "2026-11-02T19:30:42Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/facebookresearch/nevergrad/pull/1728",
+      "repository": "facebookresearch/nevergrad",
+      "title": "Fix Pareto dominance in NSGA-II ranking",
+      "state": "OPEN",
+      "created_at": "2026-11-02T19:24:05Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/meta/Ax/pull/5313",
+      "repository": "meta/Ax",
+      "title": "Preserve missing metrics when merging repeated measurements",
+      "state": "OPEN",
+      "created_at": "2026-11-02T19:04:16Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/meta-pytorch/torchtune/pull/3009",
+      "repository": "meta-pytorch/torchtune",
+      "title": "Preserve compiled optimizer step arguments when attaching LR schedulers",
+      "state": "OPEN",
+      "created_at": "2026-11-02T18:59:29Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/PythonOT/POT/pull/909",
+      "repository": "PythonOT/POT",
+      "title": "[MRG] Fix paired Gaussian distances for unequal batch sizes",
+      "state": "OPEN",
+      "created_at": "2026-11-02T18:41:28Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/facebookresearch/optimizers/pull/282",
+      "repository": "facebookresearch/optimizers",
+      "title": "Keep Schedule-Free iterates finite during zero-rate warmup",
+      "state": "OPEN",
+      "created_at": "2026-11-02T18:26:26Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/facebookresearch/theseus/pull/683",
+      "repository": "facebookresearch/theseus",
+      "title": "Fix near-pi logarithms with tied largest rotation diagonals",
+      "state": "OPEN",
+      "created_at": "2026-11-02T18:26:17Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/google-deepmind/tree/pull/156",
+      "repository": "google-deepmind/tree",
+      "title": "Keep transparent proxy type checks separate by reported class",
+      "state": "OPEN",
+      "created_at": "2026-11-02T18:26:07Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/dmlc/xgboost/pull/12786",
+      "repository": "dmlc/xgboost",
+      "title": "Normalize Arrow dictionary category names with PyArrow",
+      "state": "OPEN",
+      "created_at": "2026-11-02T17:58:16Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/apache/tvm-ffi/pull/897",
+      "repository": "apache/tvm-ffi",
+      "title": "[FIX] Keep structural byte hashes independent of storage representation",
+      "state": "CLOSED",
+      "created_at": "2026-11-02T17:58:05Z",
+      "closed_at": "2026-11-02T20:58:53Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "merged_replacement",
+        "uk": "Мейнтейнер закрив #897 на користь #898. Заміна інтегрувала інший підхід на рівні створення String і Bytes.",
+        "en": "The maintainer closed #897 in favor of #898, which integrated a different approach at String and Bytes construction.",
+        "sources": [
+          "https://github.com/apache/tvm-ffi/pull/897#issuecomment-6588300834",
+          "https://github.com/apache/tvm-ffi/pull/898"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/google-deepmind/dm_env/pull/25",
+      "repository": "google-deepmind/dm_env",
+      "title": "Reject NaN values in bounded array validation",
+      "state": "OPEN",
+      "created_at": "2026-11-02T17:38:43Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/facebookresearch/fairscale/pull/1206",
+      "repository": "facebookresearch/fairscale",
+      "title": "[fix] Preserve checkpoint owners when deep-copying modules",
+      "state": "OPEN",
+      "created_at": "2026-11-02T17:28:39Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/google/flax/pull/5637",
+      "repository": "google/flax",
+      "title": "Fix negative argnums state filters in NNX graph gradients",
+      "state": "OPEN",
+      "created_at": "2026-11-02T17:17:55Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/meta-pytorch/torchsnapshot/pull/186",
+      "repository": "meta-pytorch/torchsnapshot",
+      "title": "Preserve raw tensor bytes with byte-sized storage carriers",
+      "state": "OPEN",
+      "created_at": "2026-11-02T17:06:19Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/google/orbax/pull/3720",
+      "repository": "google/orbax",
+      "title": "Capture JSON state before asynchronous checkpoint commit",
+      "state": "OPEN",
+      "created_at": "2026-11-02T16:54:59Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/google-deepmind/chex/pull/484",
+      "repository": "google-deepmind/chex",
+      "title": "Preserve residual keyword arguments in fake_pmap",
+      "state": "OPEN",
+      "created_at": "2026-11-02T16:54:51Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/sgl-project/sglang/pull/47947",
+      "repository": "sgl-project/sglang",
+      "title": "[Fix] sampling: Apply additive penalties before repetition scaling",
+      "state": "OPEN",
+      "created_at": "2026-11-02T16:29:49Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/google-deepmind/jmp/pull/57",
+      "repository": "google-deepmind/jmp",
+      "title": "Preserve half loss-scale dtype during adjustment",
+      "state": "OPEN",
+      "created_at": "2026-11-02T16:22:11Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/google-deepmind/dm-haiku/pull/924",
+      "repository": "google-deepmind/dm-haiku",
+      "title": "Compute LayerNorm statistics in at least float32",
+      "state": "OPEN",
+      "created_at": "2026-11-02T16:15:03Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/google/grain/pull/1447",
+      "repository": "google/grain",
+      "title": "Preserve promoted dtype in optimized batching",
+      "state": "OPEN",
+      "created_at": "2026-11-02T16:15:00Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/safetensors/safetensors/pull/900",
+      "repository": "safetensors/safetensors",
+      "title": "Fix CPU allocation of empty PyTorch tensors",
+      "state": "OPEN",
+      "created_at": "2026-11-02T16:12:11Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/triton-lang/triton/pull/12590",
+      "repository": "triton-lang/triton",
+      "title": "[RUNTIME] Release autotuner arguments after failed runs",
+      "state": "CLOSED",
+      "created_at": "2026-11-02T15:50:22Z",
+      "closed_at": "2026-11-03T18:27:06Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "technical_objection",
+        "uk": "Рев’юер поставив під сумнів практичний наслідок і вказав, що виправлення не охоплює інші аргументи, які зберігає autotuner.",
+        "en": "The reviewer questioned the practical impact and said the patch did not cover other arguments retained by the autotuner.",
+        "sources": [
+          "https://github.com/triton-lang/triton/pull/12590#issuecomment-6612154783"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/meta-pytorch/data/pull/1569",
+      "repository": "meta-pytorch/data",
+      "title": "Propagate shutdown through batch wrappers",
+      "state": "OPEN",
+      "created_at": "2026-11-02T15:42:22Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/jax-ml/ml_dtypes/pull/429",
+      "repository": "jax-ml/ml_dtypes",
+      "title": "Fix complex NaN ordering in sort and searchsorted",
+      "state": "MERGED",
+      "created_at": "2026-11-02T15:33:35Z",
+      "closed_at": "2026-11-13T15:15:01Z",
+      "merged_at": "2026-11-13T15:15:01Z",
+      "merge_commit": "70c2b8137c99169e8dda2e211f4a01ccd8d61f94"
+    },
+    {
+      "url": "https://github.com/pydata/sparse/pull/1021",
+      "repository": "pydata/sparse",
+      "title": "fix: preserve output buffers in sparse reductions",
+      "state": "OPEN",
+      "created_at": "2026-11-02T15:27:55Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/google-deepmind/optax/pull/1852",
+      "repository": "google-deepmind/optax",
+      "title": "Keep zero learning rates from entering MADGRAD dual averages",
+      "state": "OPEN",
+      "created_at": "2026-11-02T15:17:56Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/abetlen/llama-cpp-python/pull/2400",
+      "repository": "abetlen/llama-cpp-python",
+      "title": "fix(cache): evict disk cache states incrementally in LRU order",
+      "state": "MERGED",
+      "created_at": "2026-11-02T15:17:53Z",
+      "closed_at": "2026-11-23T08:25:31Z",
+      "merged_at": "2026-11-23T08:25:31Z",
+      "merge_commit": "e9d42342fa95151496ec2cd93fbf4ea9066308ee"
+    },
+    {
+      "url": "https://github.com/itsOmidKarami/kraft/pull/1227",
+      "repository": "itsOmidKarami/kraft",
+      "title": "fix: refresh skills when the MCP server is already registered",
+      "state": "MERGED",
+      "created_at": "2026-11-02T11:33:42Z",
+      "closed_at": "2026-11-02T12:08:30Z",
+      "merged_at": "2026-11-02T12:08:30Z",
+      "merge_commit": "ae8813d02015bfeddeea92d26bfc7ca1f85ef53d"
+    },
+    {
+      "url": "https://github.com/google/flax/pull/5635",
+      "repository": "google/flax",
+      "title": "Pass a PRNG key to NNX WeightNorm scale initializers",
+      "state": "OPEN",
+      "created_at": "2026-11-02T02:44:20Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/google-deepmind/distrax/pull/393",
+      "repository": "google-deepmind/distrax",
+      "title": "Handle zero-probability bins in CategoricalUniform sampling",
+      "state": "OPEN",
+      "created_at": "2026-11-02T02:37:09Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/tensorly/tensorly/pull/695",
+      "repository": "tensorly/tensorly",
+      "title": "Apply weights and masks to single-factor Khatri-Rao products",
+      "state": "MERGED",
+      "created_at": "2026-11-02T02:32:44Z",
+      "closed_at": "2026-11-02T23:54:45Z",
+      "merged_at": "2026-11-02T23:54:45Z",
+      "merge_commit": "cdde62fa67b2a7424ed292223de3a049967733fe"
+    },
+    {
+      "url": "https://github.com/blackjax-devs/blackjax/pull/1068",
+      "repository": "blackjax-devs/blackjax",
+      "title": "Avoid exponential overflow in Barker proposal probabilities",
+      "state": "MERGED",
+      "created_at": "2026-11-02T02:31:51Z",
+      "closed_at": "2026-11-02T14:43:52Z",
+      "merged_at": "2026-11-02T14:43:52Z",
+      "merge_commit": "211e1e0cf74d2f87cb7e290d01617c8b9ded4b34"
+    },
+    {
+      "url": "https://github.com/cornellius-gp/gpytorch/pull/2836",
+      "repository": "cornellius-gp/gpytorch",
+      "title": "Fix multidimensional GibbsKernel normalization",
+      "state": "OPEN",
+      "created_at": "2026-11-02T02:31:09Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/pyro-ppl/numpyro/pull/2401",
+      "repository": "pyro-ppl/numpyro",
+      "title": "Keep bounded DirichletMultinomial counts in pytree data",
+      "state": "OPEN",
+      "created_at": "2026-11-02T02:29:52Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/cornellius-gp/linear_operator/pull/157",
+      "repository": "cornellius-gp/linear_operator",
+      "title": "Fix rectangular batch-repeat matrix multiplication",
+      "state": "OPEN",
+      "created_at": "2026-11-02T01:53:26Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/pyro-ppl/pyro/pull/3510",
+      "repository": "pyro-ppl/pyro",
+      "title": "Preserve cached parameters when expanding zero-inflated distributions",
+      "state": "OPEN",
+      "created_at": "2026-11-02T01:47:04Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/meta-pytorch/botorch/pull/3542",
+      "repository": "meta-pytorch/botorch",
+      "title": "Preserve scalar precision in make_scipy_bounds",
+      "state": "CLOSED",
+      "created_at": "2026-11-02T01:33:46Z",
+      "closed_at": "2026-11-05T23:32:57Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "integrated_as_commit",
+        "uk": "Бот закрив PR із посиланням на коміт, який містить виправлення й посилається на #3542. Коміт входить в історію main. Диф PR і коміту збігається.",
+        "en": "The sync bot closed the PR against a commit that contains the fix and references #3542. The commit is in main history. The PR and commit patches are identical.",
+        "sources": [
+          "https://github.com/meta-pytorch/botorch/commit/e9fc749193fcf83d3e0c1b7d6c19665b7f091fc7",
+          "https://github.com/meta-pytorch/botorch/pull/3542#pullrequestreview-5793114393",
+          "https://github.com/meta-pytorch/botorch/compare/e9fc749193fcf83d3e0c1b7d6c19665b7f091fc7...194c19ad06bc9a360d93cb2e368dc92a4df882e1"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/deepset-ai/haystack/pull/13520",
+      "repository": "deepset-ai/haystack",
+      "title": "fix: attempt remaining pipeline cleanup after component errors",
+      "state": "CLOSED",
+      "created_at": "2026-11-02T01:13:48Z",
+      "closed_at": "2026-11-11T16:51:09Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "technical_objection",
+        "uk": "Рев’юер вказав, що реалізація пропускала наступні помилки очищення без логування, і попросив конкретний сценарій використання.",
+        "en": "The reviewer said the implementation dropped later cleanup errors without logging them and requested a concrete use case.",
+        "sources": [
+          "https://github.com/deepset-ai/haystack/pull/13520#issuecomment-6801828700"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/onnx/ir-py/pull/529",
+      "repository": "onnx/ir-py",
+      "title": "[graph] preserve iterator graph input/output slice replacements",
+      "state": "MERGED",
+      "created_at": "2026-11-02T00:59:00Z",
+      "closed_at": "2026-11-05T21:21:07Z",
+      "merged_at": "2026-11-05T21:21:07Z",
+      "merge_commit": "045f02a0dad7c8135305e4f5022784d4550d40e7"
+    },
+    {
+      "url": "https://github.com/bentoml/BentoML/pull/5772",
+      "repository": "bentoml/BentoML",
+      "title": "fix: cancel ASGI application when a waiting request is cancelled",
+      "state": "OPEN",
+      "created_at": "2026-11-02T00:37:41Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/567-labs/instructor/pull/2866",
+      "repository": "567-labs/instructor",
+      "title": "fix: preserve valid Unicode in partial streaming output",
+      "state": "CLOSED",
+      "created_at": "2026-11-02T00:26:40Z",
+      "closed_at": "2026-11-05T16:40:27Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "credited_in_merged_fix",
+        "uk": "Мейнтейнер вказав, що #2866 об’єднано зі спорідненими поданнями в #2899. Злитий PR прямо називає #2866.",
+        "en": "The maintainer consolidated #2866 with related submissions in #2899. The merged PR explicitly lists #2866.",
+        "sources": [
+          "https://github.com/567-labs/instructor/pull/2866#issuecomment-6663590222",
+          "https://github.com/567-labs/instructor/pull/2899"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/pytorch/rl/pull/4662",
+      "repository": "pytorch/rl",
+      "title": "[BugFix] Jointly broadcast TruncatedNormal parameters and bounds",
+      "state": "OPEN",
+      "created_at": "2026-11-02T00:26:37Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/guidance-ai/llguidance/pull/426",
+      "repository": "guidance-ai/llguidance",
+      "title": "fix: preserve Unicode escapes when converting GBNF to Lark",
+      "state": "MERGED",
+      "created_at": "2026-11-02T00:17:48Z",
+      "closed_at": "2026-11-11T17:11:20Z",
+      "merged_at": "2026-11-11T17:11:19Z",
+      "merge_commit": "76a551bb74481214244633d0443b0f054a861f10"
+    },
+    {
+      "url": "https://github.com/onnx/onnx/pull/8734",
+      "repository": "onnx/onnx",
+      "title": "fix(shape_inference): compute integer range lengths exactly",
+      "state": "MERGED",
+      "created_at": "2026-11-02T00:14:09Z",
+      "closed_at": "2026-11-04T01:09:20Z",
+      "merged_at": "2026-11-04T01:09:20Z",
+      "merge_commit": "22ac1f97bb91b8b3933ed2245fe3151a4979f13c"
+    },
+    {
+      "url": "https://github.com/dask/distributed/pull/9384",
+      "repository": "dask/distributed",
+      "title": "[unsupervised AI] Preserve serialized dictionary headers",
+      "state": "OPEN",
+      "created_at": "2026-11-02T00:02:21Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/dagster-io/dagster/pull/34381",
+      "repository": "dagster-io/dagster",
+      "title": "fix: avoid busy polling pending pool claims",
+      "state": "OPEN",
+      "created_at": "2026-11-02T00:02:19Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/dask/dask/pull/12694",
+      "repository": "dask/dask",
+      "title": "[unsupervised AI] Accept false-valued cached dependencies",
+      "state": "OPEN",
+      "created_at": "2026-11-01T23:49:30Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/pytorch/tensordict/pull/3426",
+      "repository": "pytorch/tensordict",
+      "title": "[BugFix] Honor partial checkpoint loading for TensorDictParams children",
+      "state": "CLOSED",
+      "created_at": "2026-11-01T00:19:07Z",
+      "closed_at": "2026-11-01T20:19:08Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "credited_in_merged_fix",
+        "uk": "Мейнтейнер подякував за звіт і тести та зарахував попередню пропозицію у злитому #3427.",
+        "en": "The maintainer thanked the author for the report and tests and credited the earlier proposal in merged #3427.",
+        "sources": [
+          "https://github.com/pytorch/tensordict/pull/3426#issuecomment-6563347852",
+          "https://github.com/pytorch/tensordict/pull/3427"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/cornellius-gp/gpytorch/pull/2835",
+      "repository": "cornellius-gp/gpytorch",
+      "title": "Clear inference caches on module transformations",
+      "state": "CLOSED",
+      "created_at": "2026-11-01T00:17:07Z",
+      "closed_at": "2026-11-01T01:27:23Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "unexplained",
+        "uk": "Історія показує закриття. Автор попросив уточнити причину, публічної відповіді у перевіреній історії немає.",
+        "en": "The timeline records the closure. The author asked why, and the reviewed public history contains no response.",
+        "sources": [
+          "https://github.com/cornellius-gp/gpytorch/pull/2835",
+          "https://github.com/cornellius-gp/gpytorch/pull/2835#issuecomment-6564436864"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/pytorch/rl/pull/4660",
+      "repository": "pytorch/rl",
+      "title": "[BugFix] Apply IndependentNormal location scaling during construction",
+      "state": "OPEN",
+      "created_at": "2026-11-01T00:14:15Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/tensorflow/tensorboard/pull/7169",
+      "repository": "tensorflow/tensorboard",
+      "title": "Fix flush deadlock after writing an empty event",
+      "state": "OPEN",
+      "created_at": "2026-11-01T00:02:44Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/nmslib/hnswlib/pull/705",
+      "repository": "nmslib/hnswlib",
+      "title": "Restore brute-force label lookup after loading an index",
+      "state": "OPEN",
+      "created_at": "2026-10-31T23:56:00Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/vibrantlabsai/ragas/pull/3075",
+      "repository": "vibrantlabsai/ragas",
+      "title": "fix(backends): preserve JSONL artifacts on failed saves",
+      "state": "OPEN",
+      "created_at": "2026-10-31T23:40:19Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/facebookresearch/faiss/pull/5826",
+      "repository": "facebookresearch/faiss",
+      "title": "fix: respect n0 in Torch reconstruct_n default count",
+      "state": "OPEN",
+      "created_at": "2026-10-31T23:33:37Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/wandb/weave/pull/8086",
+      "repository": "wandb/weave",
+      "title": "fix(weave): include cached tokens in Conversation Anthropic usage",
+      "state": "OPEN",
+      "created_at": "2026-10-31T23:21:24Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/docling-project/docling-core/pull/953",
+      "repository": "docling-project/docling-core",
+      "title": "fix: remap copied document comment references",
+      "state": "OPEN",
+      "created_at": "2026-10-31T23:06:28Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/braintrustdata/braintrust-sdk-javascript/pull/2701",
+      "repository": "braintrustdata/braintrust-sdk-javascript",
+      "title": "fix: preserve UTF-8 in logged ReadableStream byte chunks",
+      "state": "MERGED",
+      "created_at": "2026-10-31T22:52:22Z",
+      "closed_at": "2026-11-02T11:37:30Z",
+      "merged_at": "2026-11-02T11:37:30Z",
+      "merge_commit": "27181871510a46d294b7fc96d1d76496443a8a20"
+    },
+    {
+      "url": "https://github.com/SeldonIO/MLServer/pull/2638",
+      "repository": "SeldonIO/MLServer",
+      "title": "fix(batching): preserve peers when a batch request is cancelled",
+      "state": "OPEN",
+      "created_at": "2026-10-31T22:10:12Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/optuna/optuna/pull/6942",
+      "repository": "optuna/optuna",
+      "title": "Reject journal trial access after study deletion",
+      "state": "CLOSED",
+      "created_at": "2026-10-31T22:06:54Z",
+      "closed_at": "2026-11-02T04:55:34Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "priority_tradeoff",
+        "uk": "Мейнтейнер зрозумів проблему узгодженості, але оцінив практичну користь як недостатню для супроводу зміни й тестів.",
+        "en": "The maintainer understood the consistency issue but judged its practical impact too limited for the behavior and test maintenance cost.",
+        "sources": [
+          "https://github.com/optuna/optuna/pull/6942#issuecomment-6569403725"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/milvus-io/pymilvus/pull/3903",
+      "repository": "milvus-io/pymilvus",
+      "title": "fix: return no query rows for an empty ID selection",
+      "state": "OPEN",
+      "created_at": "2026-10-31T21:55:01Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/onnx/ir-py/pull/521",
+      "repository": "onnx/ir-py",
+      "title": "[passes] Preserve public output aliases during Identity elimination",
+      "state": "MERGED",
+      "created_at": "2026-10-31T21:54:47Z",
+      "closed_at": "2026-11-03T16:40:54Z",
+      "merged_at": "2026-11-03T16:40:54Z",
+      "merge_commit": "8dd310a29ebce88081d2b5e3b90db84720a48d19"
+    },
+    {
+      "url": "https://github.com/redis/redis-py/pull/4550",
+      "repository": "redis/redis-py",
+      "title": "Fix connection cleanup when MONITOR context entry fails",
+      "state": "MERGED",
+      "created_at": "2026-10-31T21:52:45Z",
+      "closed_at": "2026-11-04T15:44:00Z",
+      "merged_at": "2026-11-04T15:44:00Z",
+      "merge_commit": "d9fede6eb8c3836a9c632e75303584050f6617de"
+    },
+    {
+      "url": "https://github.com/chroma-core/chroma/pull/7975",
+      "repository": "chroma-core/chroma",
+      "title": "[BUG](python): Isolate persistent settings",
+      "state": "OPEN",
+      "created_at": "2026-10-31T21:51:26Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/microsoft/semantic-kernel/pull/14701",
+      "repository": "microsoft/semantic-kernel",
+      "title": "Python: close native generators when stream invocations end",
+      "state": "MERGED",
+      "created_at": "2026-10-31T21:34:39Z",
+      "closed_at": "2026-11-04T14:46:54Z",
+      "merged_at": "2026-11-04T14:46:53Z",
+      "merge_commit": "78f612433829a9bd858e92521c1249d79865bb4f"
+    },
+    {
+      "url": "https://github.com/bentoml/BentoML/pull/5771",
+      "repository": "bentoml/BentoML",
+      "title": "fix: propagate split-batch recombination errors",
+      "state": "OPEN",
+      "created_at": "2026-10-31T21:11:59Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/langchain-ai/langsmith-python/pull/88",
+      "repository": "langchain-ai/langsmith-python",
+      "title": "fix(client): normalize optional bulk example arguments",
+      "state": "OPEN",
+      "created_at": "2026-10-31T19:37:20Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/langfuse/langfuse-python/pull/2084",
+      "repository": "langfuse/langfuse-python",
+      "title": "fix: preserve surrogate-containing metadata in OTLP",
+      "state": "OPEN",
+      "created_at": "2026-10-31T19:22:24Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/huggingface/accelerate/pull/4484",
+      "repository": "huggingface/accelerate",
+      "title": "Fix scalar tensor reconstruction in initialize_tensors",
+      "state": "CLOSED",
+      "created_at": "2026-10-31T19:15:39Z",
+      "closed_at": "2026-11-13T22:19:36Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "contribution_process",
+        "uk": "Проєкт закривав відкриті PR під час переходу на нові правила. Мейнтейнер запропонував оновити подання й перевідкрити.",
+        "en": "The project closed existing PRs while migrating to a new contribution guide. The maintainer invited an update and reopening.",
+        "sources": [
+          "https://github.com/huggingface/accelerate/pull/4484#issuecomment-6866327779"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/weaviate/weaviate-python-client/pull/2229",
+      "repository": "weaviate/weaviate-python-client",
+      "title": "fix: preserve single-component vector conversion",
+      "state": "MERGED",
+      "created_at": "2026-10-31T19:14:35Z",
+      "closed_at": "2026-11-13T08:11:59Z",
+      "merged_at": "2026-11-13T08:11:59Z",
+      "merge_commit": "2aafa1c495209b1515f8199b35f9478afb21761d"
+    },
+    {
+      "url": "https://github.com/qdrant/qdrant-client/pull/1654",
+      "repository": "qdrant/qdrant-client",
+      "title": "fix(conversions): handle records without payload",
+      "state": "OPEN",
+      "created_at": "2026-10-31T19:08:25Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/huggingface/datasets/pull/8916",
+      "repository": "huggingface/datasets",
+      "title": "Fix default configuration selection when updating dataset cards",
+      "state": "OPEN",
+      "created_at": "2026-10-31T18:41:21Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/PrimeIntellect-ai/verifiers/pull/3036",
+      "repository": "PrimeIntellect-ai/verifiers",
+      "title": "fix: include failure messages in rollout completion logs",
+      "state": "OPEN",
+      "created_at": "2026-10-31T17:59:54Z",
+      "closed_at": null,
+      "merged_at": null,
+      "merge_commit": null
+    },
+    {
+      "url": "https://github.com/PrimeIntellect-ai/verifiers/pull/2925",
+      "repository": "PrimeIntellect-ai/verifiers",
+      "title": "fix(agent): isolate sampling for model or client pinned seats",
+      "state": "CLOSED",
+      "created_at": "2026-10-20T14:58:29Z",
+      "closed_at": "2026-10-24T14:13:08Z",
+      "merged_at": null,
+      "merge_commit": null,
+      "closure": {
+        "kind": "credited_in_merged_fix",
+        "uk": "Мейнтейнер підтвердив, що відтворення й дослідження вплинули на виправлення у verifiers та prime-rl.",
+        "en": "The maintainer confirmed that the reproduction and investigation shaped the fixes in verifiers and prime-rl.",
+        "sources": [
+          "https://github.com/PrimeIntellect-ai/verifiers/pull/2925#issuecomment-6385135636",
+          "https://github.com/PrimeIntellect-ai/verifiers/pull/2973",
+          "https://github.com/PrimeIntellect-ai/prime-rl/pull/4243"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/AndreyBegma/FilesDrop/pull/32",
+      "repository": "AndreyBegma/FilesDrop",
+      "title": "fix(api): retry expired cleanup and enforce URL timeout during DNS",
+      "state": "MERGED",
+      "created_at": "2026-10-20T13:37:13Z",
+      "closed_at": "2026-10-21T08:49:27Z",
+      "merged_at": "2026-10-21T08:49:27Z",
+      "merge_commit": "10c96acb9d05abac183a28d0da98ae18c03080fd"
+    }
+  ]
+}
