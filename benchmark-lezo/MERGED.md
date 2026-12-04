@@ -2,11 +2,22 @@
 
 [All PRs](CHRONOLOGY.md) · [Benchmark Lezo](README.md) · [Українською](README.uk.md)
 
-**36** authored PRs with a GitHub merge event and an exact merge commit.
-Observed 2026-12-04T00:39:06Z.
+**47** authored PRs with a GitHub merge event and an exact merge commit.
+Observed 2026-12-04T08:02:21Z.
 
 | Merged (UTC) | PR | Change | Commit |
 | --- | --- | --- | --- |
+| 2026-12-04T03:14:51Z | [antomys/CuriousBenchmarks #227](https://github.com/antomys/CuriousBenchmarks/pull/227) | Use one JsonSrcGen converter per thread | [14577d167af7](https://github.com/antomys/CuriousBenchmarks/commit/14577d167af79512ba8a30e2997b176eee9f2721) |
+| 2026-12-04T03:14:36Z | [antomys/CuriousBenchmarks #226](https://github.com/antomys/CuriousBenchmarks/pull/226) | Initialize every returned slot in the pooled iterator | [6fe2b888d5ee](https://github.com/antomys/CuriousBenchmarks/commit/6fe2b888d5eea7ffb48088477f701d9809f3e73b) |
+| 2026-12-04T03:14:25Z | [antomys/CuriousBenchmarks #225](https://github.com/antomys/CuriousBenchmarks/pull/225) | Isolate cached query builders and clear them on failure | [2907328186bd](https://github.com/antomys/CuriousBenchmarks/commit/2907328186bd5e1a6763b8532bd99736e9af40df) |
+| 2026-12-04T03:14:15Z | [antomys/CuriousBenchmarks #224](https://github.com/antomys/CuriousBenchmarks/pull/224) | Use reference equality for QueryValueStringBuilder | [b17d11dc9065](https://github.com/antomys/CuriousBenchmarks/commit/b17d11dc906527c3a4a786c3c1ca048bda9831eb) |
+| 2026-12-04T03:14:04Z | [antomys/CuriousBenchmarks #223](https://github.com/antomys/CuriousBenchmarks/pull/223) | Build pooled slugs from the written prefix | [2f25eb7034fa](https://github.com/antomys/CuriousBenchmarks/commit/2f25eb7034fa06bac114adcece9380c20ea73d8f) |
+| 2026-12-04T03:13:54Z | [antomys/CuriousBenchmarks #220](https://github.com/antomys/CuriousBenchmarks/pull/220) | Handle root-relative paths in URI benchmark helpers | [60ad05b20f07](https://github.com/antomys/CuriousBenchmarks/commit/60ad05b20f07d50216cfb734d2bd4c4d45d4846a) |
+| 2026-12-04T03:12:03Z | [antomys/CuriousBenchmarks #222](https://github.com/antomys/CuriousBenchmarks/pull/222) | Describe deferred field reads in the binary serializer results | [e0d4ff3ef256](https://github.com/antomys/CuriousBenchmarks/commit/e0d4ff3ef256d3df18b32d6012363a844bfae59f) |
+| 2026-12-04T03:11:53Z | [antomys/CuriousBenchmarks #221](https://github.com/antomys/CuriousBenchmarks/pull/221) | Document the fixed-key GroupBy workload and input size | [7b89e8ae8814](https://github.com/antomys/CuriousBenchmarks/commit/7b89e8ae8814b798ae9e7918b145af3cc3dda7a9) |
+| 2026-12-04T03:11:42Z | [antomys/CuriousBenchmarks #219](https://github.com/antomys/CuriousBenchmarks/pull/219) | Require complete ratios for the machine ranking | [ad4ea2b02505](https://github.com/antomys/CuriousBenchmarks/commit/ad4ea2b025052e229518eee8a8218cc1170e97fe) |
+| 2026-12-04T03:11:32Z | [antomys/CuriousBenchmarks #218](https://github.com/antomys/CuriousBenchmarks/pull/218) | Require matching commit and job for runtime deltas | [d599c664c136](https://github.com/antomys/CuriousBenchmarks/commit/d599c664c1369288e7f545e5ef3134a39f5321c7) |
+| 2026-12-04T03:10:13Z | [antomys/CuriousBenchmarks #217](https://github.com/antomys/CuriousBenchmarks/pull/217) | Enumerate deferred LINQ sorts in SortArrayByArray benchmarks | [0d1702e9a2a4](https://github.com/antomys/CuriousBenchmarks/commit/0d1702e9a2a47d94545532513c7d8aff92f1100f) |
 | 2026-12-02T09:16:01Z | [PythonOT/POT #909](https://github.com/PythonOT/POT/pull/909) | &#91;MRG&#93; Fix paired Gaussian distances for unequal batch sizes | [a3f3736b519c](https://github.com/PythonOT/POT/commit/a3f3736b519c75c58763663b67f37fb457031b58) |
 | 2026-11-27T03:07:11Z | [s0fractal/warrant #612](https://github.com/s0fractal/warrant/pull/612) | graph: find grounded cycles in one closure traversal | [1acd188539e1](https://github.com/s0fractal/warrant/commit/1acd188539e1901ea216c17d19e16af3a6f8827b) |
 | 2026-11-27T02:55:46Z | [s0fractal/warrant #613](https://github.com/s0fractal/warrant/pull/613) | agent find: respect JSON types in exact filters | [ca4bfaa7a7fa](https://github.com/s0fractal/warrant/commit/ca4bfaa7a7fa6593e87a5ff436784e674b32b578) |
