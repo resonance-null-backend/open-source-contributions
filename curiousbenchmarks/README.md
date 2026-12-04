@@ -1,14 +1,14 @@
 # CuriousBenchmarks
 
-[Українською](README.uk.md) · [Contribution record](../README.md) · [Published audit](https://github.com/resonance-null-backend/audits/tree/main/curiousbenchmarks/2026-12-03)
+[Українською](README.uk.md) · [Contribution record](../README.md) · [Published audit](https://github.com/resonance-null-backend/audits/blob/main/curiousbenchmarks/2026-12-03/README.md)
 
 On 3 December 2026, we reviewed how CuriousBenchmarks executes and compares .NET benchmark workloads. The [audited revision](https://github.com/antomys/CuriousBenchmarks/tree/0c1a59a674a76aa1b99f2582ecdec579aac61bc5) includes LINQ benchmarks that built deferred queries. An enumeration control checked that the intended sort actually read 10,000 keys for 10,000 models.
 
-The audit records eleven findings. The local review accepted the eighth revision, and eleven focused proposals were opened upstream from 21:56:09 through 21:56:40 UTC. The published audit records the reproducibility checks, proposed changes and original CI observation. In the 4 December 2026 UTC status refresh, all eleven proposals were **open**, with **zero direct merges**. [Current projects and statuses](../benchmark-lezo/CHRONOLOGY.md#december-2026)
+The audit records eleven findings. The local review accepted the eighth revision, and eleven focused proposals were opened upstream from 21:56:09 through 21:56:40 UTC. The published audit records the reproducibility checks, proposed changes and original CI observation. On 4 December 2026, the maintainer merged **all eleven pull requests** into `master` between 03:10:13 and 03:14:51 UTC. [Current projects and statuses](../benchmark-lezo/CHRONOLOGY.md#december-2026)
 
 ## Findings
 
-| Finding | Proposal |
+| Finding | Merged pull request |
 | --- | --- |
 | F01 · Execute deferred LINQ sorts | [#217](https://github.com/antomys/CuriousBenchmarks/pull/217) |
 | F02 · Require matched commit and job for comparisons | [#218](https://github.com/antomys/CuriousBenchmarks/pull/218) |

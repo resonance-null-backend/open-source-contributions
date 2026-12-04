@@ -1,5 +1,5 @@
 {
-  "observed_at_utc": "2026-12-04T00:39:06Z",
+  "observed_at_utc": "2026-12-04T08:02:21Z",
   "scope": "Public pull requests authored by resonance-null in repositories owned by other accounts.",
   "source": {
     "query": "author:resonance-null is:pr is:public sort:created-desc",
@@ -1760,121 +1760,121 @@
       "number": 217,
       "url": "https://github.com/antomys/CuriousBenchmarks/pull/217",
       "title": "Enumerate deferred LINQ sorts in SortArrayByArray benchmarks",
-      "state": "OPEN",
+      "state": "MERGED",
       "created_at": "2026-12-03T21:56:09Z",
-      "closed_at": null,
-      "merged_at": null,
-      "merge_commit": null
+      "closed_at": "2026-12-04T03:10:14Z",
+      "merged_at": "2026-12-04T03:10:13Z",
+      "merge_commit": "0d1702e9a2a47d94545532513c7d8aff92f1100f"
     },
     {
       "repository": "antomys/CuriousBenchmarks",
       "number": 218,
       "url": "https://github.com/antomys/CuriousBenchmarks/pull/218",
       "title": "Require matching commit and job for runtime deltas",
-      "state": "OPEN",
+      "state": "MERGED",
       "created_at": "2026-12-03T21:56:22Z",
-      "closed_at": null,
-      "merged_at": null,
-      "merge_commit": null
+      "closed_at": "2026-12-04T03:11:32Z",
+      "merged_at": "2026-12-04T03:11:32Z",
+      "merge_commit": "d599c664c1369288e7f545e5ef3134a39f5321c7"
     },
     {
       "repository": "antomys/CuriousBenchmarks",
       "number": 219,
       "url": "https://github.com/antomys/CuriousBenchmarks/pull/219",
       "title": "Require complete ratios for the machine ranking",
-      "state": "OPEN",
+      "state": "MERGED",
       "created_at": "2026-12-03T21:56:24Z",
-      "closed_at": null,
-      "merged_at": null,
-      "merge_commit": null
+      "closed_at": "2026-12-04T03:11:42Z",
+      "merged_at": "2026-12-04T03:11:42Z",
+      "merge_commit": "ad4ea2b025052e229518eee8a8218cc1170e97fe"
     },
     {
       "repository": "antomys/CuriousBenchmarks",
       "number": 220,
       "url": "https://github.com/antomys/CuriousBenchmarks/pull/220",
       "title": "Handle root-relative paths in URI benchmark helpers",
-      "state": "OPEN",
+      "state": "MERGED",
       "created_at": "2026-12-03T21:56:26Z",
-      "closed_at": null,
-      "merged_at": null,
-      "merge_commit": null
+      "closed_at": "2026-12-04T03:13:54Z",
+      "merged_at": "2026-12-04T03:13:54Z",
+      "merge_commit": "60ad05b20f07d50216cfb734d2bd4c4d45d4846a"
     },
     {
       "repository": "antomys/CuriousBenchmarks",
       "number": 221,
       "url": "https://github.com/antomys/CuriousBenchmarks/pull/221",
       "title": "Document the fixed-key GroupBy workload and input size",
-      "state": "OPEN",
+      "state": "MERGED",
       "created_at": "2026-12-03T21:56:28Z",
-      "closed_at": null,
-      "merged_at": null,
-      "merge_commit": null
+      "closed_at": "2026-12-04T03:11:53Z",
+      "merged_at": "2026-12-04T03:11:53Z",
+      "merge_commit": "7b89e8ae8814b798ae9e7918b145af3cc3dda7a9"
     },
     {
       "repository": "antomys/CuriousBenchmarks",
       "number": 222,
       "url": "https://github.com/antomys/CuriousBenchmarks/pull/222",
       "title": "Describe deferred field reads in the binary serializer results",
-      "state": "OPEN",
+      "state": "MERGED",
       "created_at": "2026-12-03T21:56:30Z",
-      "closed_at": null,
-      "merged_at": null,
-      "merge_commit": null
+      "closed_at": "2026-12-04T03:12:03Z",
+      "merged_at": "2026-12-04T03:12:03Z",
+      "merge_commit": "e0d4ff3ef256d3df18b32d6012363a844bfae59f"
     },
     {
       "repository": "antomys/CuriousBenchmarks",
       "number": 223,
       "url": "https://github.com/antomys/CuriousBenchmarks/pull/223",
       "title": "Build pooled slugs from the written prefix",
-      "state": "OPEN",
+      "state": "MERGED",
       "created_at": "2026-12-03T21:56:32Z",
-      "closed_at": null,
-      "merged_at": null,
-      "merge_commit": null
+      "closed_at": "2026-12-04T03:14:04Z",
+      "merged_at": "2026-12-04T03:14:04Z",
+      "merge_commit": "2f25eb7034fa06bac114adcece9380c20ea73d8f"
     },
     {
       "repository": "antomys/CuriousBenchmarks",
       "number": 224,
       "url": "https://github.com/antomys/CuriousBenchmarks/pull/224",
       "title": "Use reference equality for QueryValueStringBuilder",
-      "state": "OPEN",
+      "state": "MERGED",
       "created_at": "2026-12-03T21:56:34Z",
-      "closed_at": null,
-      "merged_at": null,
-      "merge_commit": null
+      "closed_at": "2026-12-04T03:14:15Z",
+      "merged_at": "2026-12-04T03:14:15Z",
+      "merge_commit": "b17d11dc906527c3a4a786c3c1ca048bda9831eb"
     },
     {
       "repository": "antomys/CuriousBenchmarks",
       "number": 225,
       "url": "https://github.com/antomys/CuriousBenchmarks/pull/225",
       "title": "Isolate cached query builders and clear them on failure",
-      "state": "OPEN",
+      "state": "MERGED",
       "created_at": "2026-12-03T21:56:36Z",
-      "closed_at": null,
-      "merged_at": null,
-      "merge_commit": null
+      "closed_at": "2026-12-04T03:14:26Z",
+      "merged_at": "2026-12-04T03:14:25Z",
+      "merge_commit": "2907328186bd5e1a6763b8532bd99736e9af40df"
     },
     {
       "repository": "antomys/CuriousBenchmarks",
       "number": 226,
       "url": "https://github.com/antomys/CuriousBenchmarks/pull/226",
       "title": "Initialize every returned slot in the pooled iterator",
-      "state": "OPEN",
+      "state": "MERGED",
       "created_at": "2026-12-03T21:56:38Z",
-      "closed_at": null,
-      "merged_at": null,
-      "merge_commit": null
+      "closed_at": "2026-12-04T03:14:36Z",
+      "merged_at": "2026-12-04T03:14:36Z",
+      "merge_commit": "6fe2b888d5eea7ffb48088477f701d9809f3e73b"
     },
     {
       "repository": "antomys/CuriousBenchmarks",
       "number": 227,
       "url": "https://github.com/antomys/CuriousBenchmarks/pull/227",
       "title": "Use one JsonSrcGen converter per thread",
-      "state": "OPEN",
+      "state": "MERGED",
       "created_at": "2026-12-03T21:56:40Z",
-      "closed_at": null,
-      "merged_at": null,
-      "merge_commit": null
+      "closed_at": "2026-12-04T03:14:51Z",
+      "merged_at": "2026-12-04T03:14:51Z",
+      "merge_commit": "14577d167af79512ba8a30e2997b176eee9f2721"
     }
   ]
 }

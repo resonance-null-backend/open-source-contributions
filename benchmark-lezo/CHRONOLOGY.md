@@ -2,8 +2,8 @@
 
 [Benchmark Lezo](README.md) · [Українською](README.uk.md) · [Direct merges](MERGED.md)
 
-Observed **2026-12-04T00:39:06Z**. **170** public pull requests across **93** external repositories.
-**36 merged**, **106 open**, **28 closed without a direct merge**.
+Observed **2026-12-04T08:02:21Z**. **170** public pull requests across **93** external repositories.
+**47 merged**, **95 open**, **28 closed without a direct merge**.
 
 Ordered by submission time in UTC. Each row links to the original GitHub conversation.
 The [original journal](history/2026-11-26/PR_LOG.md#closure-outcomes) preserves source links and outcomes for older closed pull requests.
@@ -343,24 +343,24 @@ The [original journal](history/2026-11-26/PR_LOG.md#closure-outcomes) preserves 
 - [NVIDIA/warp #2486](https://github.com/NVIDIA/warp/pull/2486) · Test float16 atan2 jet derivatives after scaling
   - Opened 2026-12-01T20:59:16Z · Open
 - [antomys/CuriousBenchmarks #217](https://github.com/antomys/CuriousBenchmarks/pull/217) · Enumerate deferred LINQ sorts in SortArrayByArray benchmarks
-  - Opened 2026-12-03T21:56:09Z · Open
+  - Opened 2026-12-03T21:56:09Z · Merged 2026-12-04T03:10:13Z · [0d1702e9a2a4](https://github.com/antomys/CuriousBenchmarks/commit/0d1702e9a2a47d94545532513c7d8aff92f1100f)
 - [antomys/CuriousBenchmarks #218](https://github.com/antomys/CuriousBenchmarks/pull/218) · Require matching commit and job for runtime deltas
-  - Opened 2026-12-03T21:56:22Z · Open
+  - Opened 2026-12-03T21:56:22Z · Merged 2026-12-04T03:11:32Z · [d599c664c136](https://github.com/antomys/CuriousBenchmarks/commit/d599c664c1369288e7f545e5ef3134a39f5321c7)
 - [antomys/CuriousBenchmarks #219](https://github.com/antomys/CuriousBenchmarks/pull/219) · Require complete ratios for the machine ranking
-  - Opened 2026-12-03T21:56:24Z · Open
+  - Opened 2026-12-03T21:56:24Z · Merged 2026-12-04T03:11:42Z · [ad4ea2b02505](https://github.com/antomys/CuriousBenchmarks/commit/ad4ea2b025052e229518eee8a8218cc1170e97fe)
 - [antomys/CuriousBenchmarks #220](https://github.com/antomys/CuriousBenchmarks/pull/220) · Handle root-relative paths in URI benchmark helpers
-  - Opened 2026-12-03T21:56:26Z · Open
+  - Opened 2026-12-03T21:56:26Z · Merged 2026-12-04T03:13:54Z · [60ad05b20f07](https://github.com/antomys/CuriousBenchmarks/commit/60ad05b20f07d50216cfb734d2bd4c4d45d4846a)
 - [antomys/CuriousBenchmarks #221](https://github.com/antomys/CuriousBenchmarks/pull/221) · Document the fixed-key GroupBy workload and input size
-  - Opened 2026-12-03T21:56:28Z · Open
+  - Opened 2026-12-03T21:56:28Z · Merged 2026-12-04T03:11:53Z · [7b89e8ae8814](https://github.com/antomys/CuriousBenchmarks/commit/7b89e8ae8814b798ae9e7918b145af3cc3dda7a9)
 - [antomys/CuriousBenchmarks #222](https://github.com/antomys/CuriousBenchmarks/pull/222) · Describe deferred field reads in the binary serializer results
-  - Opened 2026-12-03T21:56:30Z · Open
+  - Opened 2026-12-03T21:56:30Z · Merged 2026-12-04T03:12:03Z · [e0d4ff3ef256](https://github.com/antomys/CuriousBenchmarks/commit/e0d4ff3ef256d3df18b32d6012363a844bfae59f)
 - [antomys/CuriousBenchmarks #223](https://github.com/antomys/CuriousBenchmarks/pull/223) · Build pooled slugs from the written prefix
-  - Opened 2026-12-03T21:56:32Z · Open
+  - Opened 2026-12-03T21:56:32Z · Merged 2026-12-04T03:14:04Z · [2f25eb7034fa](https://github.com/antomys/CuriousBenchmarks/commit/2f25eb7034fa06bac114adcece9380c20ea73d8f)
 - [antomys/CuriousBenchmarks #224](https://github.com/antomys/CuriousBenchmarks/pull/224) · Use reference equality for QueryValueStringBuilder
-  - Opened 2026-12-03T21:56:34Z · Open
+  - Opened 2026-12-03T21:56:34Z · Merged 2026-12-04T03:14:15Z · [b17d11dc9065](https://github.com/antomys/CuriousBenchmarks/commit/b17d11dc906527c3a4a786c3c1ca048bda9831eb)
 - [antomys/CuriousBenchmarks #225](https://github.com/antomys/CuriousBenchmarks/pull/225) · Isolate cached query builders and clear them on failure
-  - Opened 2026-12-03T21:56:36Z · Open
+  - Opened 2026-12-03T21:56:36Z · Merged 2026-12-04T03:14:25Z · [2907328186bd](https://github.com/antomys/CuriousBenchmarks/commit/2907328186bd5e1a6763b8532bd99736e9af40df)
 - [antomys/CuriousBenchmarks #226](https://github.com/antomys/CuriousBenchmarks/pull/226) · Initialize every returned slot in the pooled iterator
-  - Opened 2026-12-03T21:56:38Z · Open
+  - Opened 2026-12-03T21:56:38Z · Merged 2026-12-04T03:14:36Z · [6fe2b888d5ee](https://github.com/antomys/CuriousBenchmarks/commit/6fe2b888d5eea7ffb48088477f701d9809f3e73b)
 - [antomys/CuriousBenchmarks #227](https://github.com/antomys/CuriousBenchmarks/pull/227) · Use one JsonSrcGen converter per thread
-  - Opened 2026-12-03T21:56:40Z · Open
+  - Opened 2026-12-03T21:56:40Z · Merged 2026-12-04T03:14:51Z · [14577d167af7](https://github.com/antomys/CuriousBenchmarks/commit/14577d167af79512ba8a30e2997b176eee9f2721)
